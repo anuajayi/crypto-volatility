@@ -16,8 +16,6 @@ core_packages <- c("quantmod", "TTR", "dplyr", "tidyr", "lubridate", "zoo", "e10
                    "tseries", "car", "MASS", "lmtest", "sandwich", "rpart", "ranger",
                    "gbm", "randomForest", "glmnet", "caret")
 optional_packages <- c("xgboost", "rBayesianOptimization", "signal", "ncvreg")
-to_install <- setdiff(c(core_packages, optional_packages), rownames(installed.packages()))
-if (length(to_install)) try(install.packages(to_install, repos = "https://cloud.r-project.org"), silent = TRUE)
 
 suppressPackageStartupMessages({
   for (p in core_packages) library(p, character.only = TRUE)
