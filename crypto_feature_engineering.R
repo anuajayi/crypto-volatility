@@ -53,9 +53,7 @@
 # ---------------------------------------------------------------------------
 # 0. Setup
 # ---------------------------------------------------------------------------
-required_packages <- c("quantmod", "TTR", "dplyr", "tidyr", "lubridate", "zoo")
-new_packages <- required_packages[!(required_packages %in% installed.packages()[, "Package"])]
-if (length(new_packages)) install.packages(new_packages, repos = "https://cloud.r-project.org")
+
 
 suppressPackageStartupMessages({
   library(quantmod)
