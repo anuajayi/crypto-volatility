@@ -1,20 +1,20 @@
 "Stage","Elapsed_sec"
-"1. Loading data and engineered features...",9.006
-"2. Descriptive statistics and stationarity tests (levels and returns)...",0.200000000000001
-"3. Causal Butterworth filter and ACF comparison...",0.0299999999999994
-"4. Splitting by calendar date (all coins) and robust scaling...",3.105
-"5. Outliers, correlation, VIF and PCA on training data...",1.268
-"7. Multi-Strategy Integration feature selection (stability selection over date-subsamples)...",2.899
-"8. Final Huber model, block-bootstrap coefficient inference...",1.87
-"9. Residual diagnostics per coin...",2.021
-"10. Hyperparameter tuning and model comparison...",95.395
-"11. Diebold-Mariano tests...",5.726
-"12. Per-coin forecast bias...",0.280000000000001
-"13. Conformal prediction intervals...",0.263000000000005
-"14. Feature-selection method comparison (accuracy, stability, cost)...",92.054
-"15. Ablation study of search components...",34.036
-"16. Robustness analysis...",16.78
-"17. Expanding-window walk-forward evaluation...",44.474
-"18. Explainability assessment (Lorenz Zonoid concentration, bootstrap robustness)...",212.546
-"19. Universal vs coin-specific models...",4.04999999999995
-"19b. Economic value: volatility-managed portfolios...",10.433
+"1. Loading data and engineered features...",3.59
+"2. Descriptive statistics and stationarity tests (levels and returns)...",0.154
+"3. Causal Butterworth filter and ACF comparison...",0.0229999999999997
+"4. Splitting by calendar date (all coins) and robust scaling...",2.541
+"5. Outliers, correlation, VIF and PCA on training data...",0.670999999999999
+"7. Multi-Strategy Integration feature selection (stability selection over date-subsamples)...",2.891
+"8. Final Huber model, block-bootstrap coefficient inference...",1.225
+"9. Residual diagnostics per coin...",1.516
+"10. Hyperparameter tuning and model comparison...",57.842
+"11. Diebold-Mariano tests...",3.48100000000001
+"12. Per-coin forecast bias...",0.184999999999988
+"13. Conformal prediction intervals...",0.194000000000003
+"14. Feature-selection method comparison (accuracy, stability, cost)...",47.461
+"15. Ablation study of search components...",18.435
+"16. Robustness analysis...",10.348
+"17. Expanding-window walk-forward evaluation...",27.25
+"18. Explainability assessment (Lorenz Zonoid concentration, bootstrap robustness)...",140.048
+"19. Universal vs coin-specific models...",2.24099999999999
+"19b. Economic value: volatility-managed portfolios...",6.101

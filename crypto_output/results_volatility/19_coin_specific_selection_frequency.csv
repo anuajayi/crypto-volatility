@@ -1,7 +1,7 @@
 "Symbol","Feature","Selection_Frequency","In_Model","Basis"
 "BCH","LogRV_m",1,TRUE,"stable (>= pi)"
 "BCH","LogRV_d",0.666666666666667,TRUE,"stable (>= pi)"
-"BCH","Stoch_K",0.333333333333333,FALSE,""
+"BCH","WilliamsR",0.333333333333333,FALSE,""
 "BCH","IntradayVol",0.333333333333333,FALSE,""
 "BTC","LogVolume",0.666666666666667,TRUE,"stable (>= pi)"
 "BTC","DayOfWeek",0.666666666666667,TRUE,"stable (>= pi)"

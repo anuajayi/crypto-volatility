@@ -29,10 +29,10 @@
 "MACD",0,0.6,FALSE
 "MACD_Signal",0,0.6,FALSE
 "MACD_Hist",0,0.6,FALSE
-"Stoch_K",0,0.6,FALSE
 "Stoch_D",0,0.6,FALSE
 "ROC_10",0,0.6,FALSE
 "Momentum_10",0,0.6,FALSE
+"WilliamsR",0,0.6,FALSE
 "CCI",0,0.6,FALSE
 "Volume_SMA_5",0,0.6,FALSE
 "Volume_SMA_20",0,0.6,FALSE

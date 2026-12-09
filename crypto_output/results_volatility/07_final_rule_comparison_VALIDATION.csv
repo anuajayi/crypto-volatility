@@ -1,4 +1,4 @@
 "Rule","N_Features","Huber_k","Valid_MSE","Valid_RGA","Valid_Spearman","Features","Used"
-"best_valid (single run)",4,0.25,0.236956208164332,0.800284972873206,0.583601935644916,"LogRV_w; LogRV_d; LogVolume; DayOfWeek",FALSE
-"consensus (pi >= 0.5)",4,0.575,0.237118119295541,0.800047597713364,0.583179485594585,"LogVolume; DayOfWeek; LogRV_d; LogRV_w",FALSE
-"stability selection (4 half-samples, pi >= 0.6)",3,0.25,0.256849879886284,0.778662938704627,0.542229491494036,"DayOfWeek; LogRV_w; LogVolume",TRUE
+"best_valid (single run)",4,0.25,0.236956208164333,0.800284972873207,0.583601935644916,"LogRV_w; LogRV_d; LogVolume; DayOfWeek",FALSE
+"consensus (pi >= 0.5)",4,0.575,0.237118119295542,0.800047597713365,0.583179485594585,"LogVolume; DayOfWeek; LogRV_d; LogRV_w",FALSE
+"stability selection (4 half-samples, pi >= 0.6)",3,0.25,0.256849879886285,0.778662938704628,0.542229491494036,"DayOfWeek; LogRV_w; LogVolume",TRUE
