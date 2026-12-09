@@ -1,0 +1,2305 @@
+"Method","Resample","Feature","Share"
+"Multi-Strategy + Huber (ours)",1,"Open_rel",0
+"Multi-Strategy + Huber (ours)",1,"High_rel",0
+"Multi-Strategy + Huber (ours)",1,"Low_rel",0
+"Multi-Strategy + Huber (ours)",1,"LogVolume",0.186268255638695
+"Multi-Strategy + Huber (ours)",1,"DayOfWeek",0.100786634644366
+"Multi-Strategy + Huber (ours)",1,"Quarter",0
+"Multi-Strategy + Huber (ours)",1,"PriceChange",0
+"Multi-Strategy + Huber (ours)",1,"HL_Range",0
+"Multi-Strategy + Huber (ours)",1,"CO_Ratio",0
+"Multi-Strategy + Huber (ours)",1,"SMA_5",0
+"Multi-Strategy + Huber (ours)",1,"EMA_12",0
+"Multi-Strategy + Huber (ours)",1,"EMA_26",0
+"Multi-Strategy + Huber (ours)",1,"SMA20_Slope",0
+"Multi-Strategy + Huber (ours)",1,"TypicalPrice",0
+"Multi-Strategy + Huber (ours)",1,"RollSD_5",0
+"Multi-Strategy + Huber (ours)",1,"RollSD_10",0
+"Multi-Strategy + Huber (ours)",1,"RollSD_20",0
+"Multi-Strategy + Huber (ours)",1,"ATR_14",0
+"Multi-Strategy + Huber (ours)",1,"BB_Upper",0
+"Multi-Strategy + Huber (ours)",1,"BB_Lower",0
+"Multi-Strategy + Huber (ours)",1,"BB_Width",0
+"Multi-Strategy + Huber (ours)",1,"ParkinsonVol",0
+"Multi-Strategy + Huber (ours)",1,"LogRV_d",0
+"Multi-Strategy + Huber (ours)",1,"LogRV_w",0.712945109716939
+"Multi-Strategy + Huber (ours)",1,"LogRV_m",0
+"Multi-Strategy + Huber (ours)",1,"RSI_14",0
+"Multi-Strategy + Huber (ours)",1,"MACD",0
+"Multi-Strategy + Huber (ours)",1,"MACD_Signal",0
+"Multi-Strategy + Huber (ours)",1,"MACD_Hist",0
+"Multi-Strategy + Huber (ours)",1,"Stoch_K",0
+"Multi-Strategy + Huber (ours)",1,"Stoch_D",0
+"Multi-Strategy + Huber (ours)",1,"ROC_10",0
+"Multi-Strategy + Huber (ours)",1,"Momentum_10",0
+"Multi-Strategy + Huber (ours)",1,"CCI",0
+"Multi-Strategy + Huber (ours)",1,"Volume_SMA_5",0
+"Multi-Strategy + Huber (ours)",1,"Volume_SMA_20",0
+"Multi-Strategy + Huber (ours)",1,"Volume_Ratio",0
+"Multi-Strategy + Huber (ours)",1,"OBV",0
+"Multi-Strategy + Huber (ours)",1,"VPT",0
+"Multi-Strategy + Huber (ours)",1,"CMF",0
+"Multi-Strategy + Huber (ours)",1,"Volume_ROC",0
+"Multi-Strategy + Huber (ours)",1,"DollarVolume",0
+"Multi-Strategy + Huber (ours)",1,"Amihud",0
+"Multi-Strategy + Huber (ours)",1,"RollSpread",0
+"Multi-Strategy + Huber (ours)",1,"PriceImpact",0
+"Multi-Strategy + Huber (ours)",1,"KyleLambda",0
+"Multi-Strategy + Huber (ours)",1,"IntradayVol",0
+"Multi-Strategy + Huber (ours)",1,"CLV",0
+"Multi-Strategy + Huber (ours)",1,"Gold",0
+"Multi-Strategy + Huber (ours)",1,"Gold_Return",0
+"Multi-Strategy + Huber (ours)",1,"CrudeOil",0
+"Multi-Strategy + Huber (ours)",1,"CrudeOil_Return",0
+"Multi-Strategy + Huber (ours)",1,"SP500",0
+"Multi-Strategy + Huber (ours)",1,"SP500_Return",0
+"Multi-Strategy + Huber (ours)",1,"EURUSD",0
+"Multi-Strategy + Huber (ours)",1,"EURUSD_Return",0
+"Multi-Strategy + Huber (ours)",1,"GBPUSD",0
+"Multi-Strategy + Huber (ours)",1,"GBPUSD_Return",0
+"Multi-Strategy + Huber (ours)",1,"Nikkei",0
+"Multi-Strategy + Huber (ours)",1,"Nikkei_Return",0
+"Multi-Strategy + Huber (ours)",1,"Mkt_Return",0
+"Multi-Strategy + Huber (ours)",1,"BTC_Return",0
+"Multi-Strategy + Huber (ours)",1,"Mkt_Vol20",0
+"Multi-Strategy + Huber (ours)",1,"Mkt_Trend50",0
+"Random Forest (all features)",1,"Open_rel",0
+"Random Forest (all features)",1,"High_rel",0
+"Random Forest (all features)",1,"Low_rel",0.00507354738676309
+"Random Forest (all features)",1,"LogVolume",0.0293597811926749
+"Random Forest (all features)",1,"DayOfWeek",0.383432248466986
+"Random Forest (all features)",1,"Quarter",0.00733043504306824
+"Random Forest (all features)",1,"PriceChange",0.00124838947605635
+"Random Forest (all features)",1,"HL_Range",0
+"Random Forest (all features)",1,"CO_Ratio",0.00250343948021433
+"Random Forest (all features)",1,"SMA_5",0.00101086214370819
+"Random Forest (all features)",1,"EMA_12",0.00786554790316361
+"Random Forest (all features)",1,"EMA_26",0.00543275753310854
+"Random Forest (all features)",1,"SMA20_Slope",0.00338897855968002
+"Random Forest (all features)",1,"TypicalPrice",0
+"Random Forest (all features)",1,"RollSD_5",0
+"Random Forest (all features)",1,"RollSD_10",0.00321815884579288
+"Random Forest (all features)",1,"RollSD_20",0
+"Random Forest (all features)",1,"ATR_14",0.0445071799454483
+"Random Forest (all features)",1,"BB_Upper",0
+"Random Forest (all features)",1,"BB_Lower",0.00157367163615407
+"Random Forest (all features)",1,"BB_Width",0
+"Random Forest (all features)",1,"ParkinsonVol",0.067654517781228
+"Random Forest (all features)",1,"LogRV_d",0.00477684502555399
+"Random Forest (all features)",1,"LogRV_w",0.177531928082827
+"Random Forest (all features)",1,"LogRV_m",0.0700184107503525
+"Random Forest (all features)",1,"RSI_14",0.00693330605452529
+"Random Forest (all features)",1,"MACD",0
+"Random Forest (all features)",1,"MACD_Signal",0
+"Random Forest (all features)",1,"MACD_Hist",0
+"Random Forest (all features)",1,"Stoch_K",0.0127878902343718
+"Random Forest (all features)",1,"Stoch_D",0.0111819331128806
+"Random Forest (all features)",1,"ROC_10",0.00359130029343068
+"Random Forest (all features)",1,"Momentum_10",0.00334410538502675
+"Random Forest (all features)",1,"CCI",0.00140640144764512
+"Random Forest (all features)",1,"Volume_SMA_5",0.00292644779959159
+"Random Forest (all features)",1,"Volume_SMA_20",0
+"Random Forest (all features)",1,"Volume_Ratio",0.00432967328983493
+"Random Forest (all features)",1,"OBV",0
+"Random Forest (all features)",1,"VPT",0
+"Random Forest (all features)",1,"CMF",0.00516684042079825
+"Random Forest (all features)",1,"Volume_ROC",0.00725597780338634
+"Random Forest (all features)",1,"DollarVolume",0
+"Random Forest (all features)",1,"Amihud",0
+"Random Forest (all features)",1,"RollSpread",0
+"Random Forest (all features)",1,"PriceImpact",0
+"Random Forest (all features)",1,"KyleLambda",0.00190356344615878
+"Random Forest (all features)",1,"IntradayVol",0.0246711051162306
+"Random Forest (all features)",1,"CLV",0
+"Random Forest (all features)",1,"Gold",0.012471026395806
+"Random Forest (all features)",1,"Gold_Return",0
+"Random Forest (all features)",1,"CrudeOil",0.0062313882911551
+"Random Forest (all features)",1,"CrudeOil_Return",0.000900146228533598
+"Random Forest (all features)",1,"SP500",0
+"Random Forest (all features)",1,"SP500_Return",0.00961314274624244
+"Random Forest (all features)",1,"EURUSD",0.00114376846608583
+"Random Forest (all features)",1,"EURUSD_Return",0
+"Random Forest (all features)",1,"GBPUSD",0.0117413925759098
+"Random Forest (all features)",1,"GBPUSD_Return",0.00735222427878048
+"Random Forest (all features)",1,"Nikkei",0
+"Random Forest (all features)",1,"Nikkei_Return",0
+"Random Forest (all features)",1,"Mkt_Return",0.0235406386716983
+"Random Forest (all features)",1,"BTC_Return",0.00261169928623397
+"Random Forest (all features)",1,"Mkt_Vol20",0.0101230969171658
+"Random Forest (all features)",1,"Mkt_Trend50",0.0128462324857282
+"ExtraTrees (all features)",1,"Open_rel",0
+"ExtraTrees (all features)",1,"High_rel",0.0109781523892708
+"ExtraTrees (all features)",1,"Low_rel",0
+"ExtraTrees (all features)",1,"LogVolume",0.0117908362923029
+"ExtraTrees (all features)",1,"DayOfWeek",0.25697157095372
+"ExtraTrees (all features)",1,"Quarter",0.0336392498638997
+"ExtraTrees (all features)",1,"PriceChange",0.00844099444071142
+"ExtraTrees (all features)",1,"HL_Range",0
+"ExtraTrees (all features)",1,"CO_Ratio",0
+"ExtraTrees (all features)",1,"SMA_5",0.00891750413920839
+"ExtraTrees (all features)",1,"EMA_12",0.00608773811521362
+"ExtraTrees (all features)",1,"EMA_26",0.0216316698750303
+"ExtraTrees (all features)",1,"SMA20_Slope",0
+"ExtraTrees (all features)",1,"TypicalPrice",0
+"ExtraTrees (all features)",1,"RollSD_5",0.0198688761172691
+"ExtraTrees (all features)",1,"RollSD_10",0.0423904452777675
+"ExtraTrees (all features)",1,"RollSD_20",0
+"ExtraTrees (all features)",1,"ATR_14",0.0264019491225145
+"ExtraTrees (all features)",1,"BB_Upper",0.0057006107918193
+"ExtraTrees (all features)",1,"BB_Lower",0.00989597303521188
+"ExtraTrees (all features)",1,"BB_Width",0
+"ExtraTrees (all features)",1,"ParkinsonVol",0.0672503888468088
+"ExtraTrees (all features)",1,"LogRV_d",0.0555149111130204
+"ExtraTrees (all features)",1,"LogRV_w",0.0983504024909042
+"ExtraTrees (all features)",1,"LogRV_m",0.0458691763991968
+"ExtraTrees (all features)",1,"RSI_14",0
+"ExtraTrees (all features)",1,"MACD",0
+"ExtraTrees (all features)",1,"MACD_Signal",0.00734733875654245
+"ExtraTrees (all features)",1,"MACD_Hist",0.00554690897803931
+"ExtraTrees (all features)",1,"Stoch_K",0.0188037610273685
+"ExtraTrees (all features)",1,"Stoch_D",0
+"ExtraTrees (all features)",1,"ROC_10",0.00890640323664781
+"ExtraTrees (all features)",1,"Momentum_10",0
+"ExtraTrees (all features)",1,"CCI",0.0173815481291759
+"ExtraTrees (all features)",1,"Volume_SMA_5",0.0139696698520613
+"ExtraTrees (all features)",1,"Volume_SMA_20",0.00858354996719412
+"ExtraTrees (all features)",1,"Volume_Ratio",0.00283854161379018
+"ExtraTrees (all features)",1,"OBV",0.00355629502999081
+"ExtraTrees (all features)",1,"VPT",0.0105587405889696
+"ExtraTrees (all features)",1,"CMF",0
+"ExtraTrees (all features)",1,"Volume_ROC",0.00619880658573348
+"ExtraTrees (all features)",1,"DollarVolume",0
+"ExtraTrees (all features)",1,"Amihud",0
+"ExtraTrees (all features)",1,"RollSpread",0
+"ExtraTrees (all features)",1,"PriceImpact",0
+"ExtraTrees (all features)",1,"KyleLambda",0
+"ExtraTrees (all features)",1,"IntradayVol",0.0739984954484473
+"ExtraTrees (all features)",1,"CLV",0.00773575181134493
+"ExtraTrees (all features)",1,"Gold",0.0175061886470879
+"ExtraTrees (all features)",1,"Gold_Return",0
+"ExtraTrees (all features)",1,"CrudeOil",0
+"ExtraTrees (all features)",1,"CrudeOil_Return",0
+"ExtraTrees (all features)",1,"SP500",0
+"ExtraTrees (all features)",1,"SP500_Return",0.00299942555440551
+"ExtraTrees (all features)",1,"EURUSD",0
+"ExtraTrees (all features)",1,"EURUSD_Return",0
+"ExtraTrees (all features)",1,"GBPUSD",0
+"ExtraTrees (all features)",1,"GBPUSD_Return",0
+"ExtraTrees (all features)",1,"Nikkei",0.00145163110180007
+"ExtraTrees (all features)",1,"Nikkei_Return",0.0120618864214169
+"ExtraTrees (all features)",1,"Mkt_Return",0
+"ExtraTrees (all features)",1,"BTC_Return",0.00288385571943602
+"ExtraTrees (all features)",1,"Mkt_Vol20",0.0184884212956817
+"ExtraTrees (all features)",1,"Mkt_Trend50",0.0294823309709963
+"GBM (all features)",1,"Open_rel",0
+"GBM (all features)",1,"High_rel",0.00221615270053063
+"GBM (all features)",1,"Low_rel",7.35261574555587e-05
+"GBM (all features)",1,"LogVolume",0.00244563379049637
+"GBM (all features)",1,"DayOfWeek",0.48461501635102
+"GBM (all features)",1,"Quarter",0.00231641206918933
+"GBM (all features)",1,"PriceChange",0
+"GBM (all features)",1,"HL_Range",0.00178891061595282
+"GBM (all features)",1,"CO_Ratio",0.00141007754804426
+"GBM (all features)",1,"SMA_5",0.0130289639981703
+"GBM (all features)",1,"EMA_12",0.00568911172667367
+"GBM (all features)",1,"EMA_26",0
+"GBM (all features)",1,"SMA20_Slope",0
+"GBM (all features)",1,"TypicalPrice",0
+"GBM (all features)",1,"RollSD_5",0.00118590639170424
+"GBM (all features)",1,"RollSD_10",0
+"GBM (all features)",1,"RollSD_20",0
+"GBM (all features)",1,"ATR_14",0.00666025151362708
+"GBM (all features)",1,"BB_Upper",0.000321908424962642
+"GBM (all features)",1,"BB_Lower",0.00792029345530778
+"GBM (all features)",1,"BB_Width",0
+"GBM (all features)",1,"ParkinsonVol",0.0165128279430029
+"GBM (all features)",1,"LogRV_d",0.0376346883311111
+"GBM (all features)",1,"LogRV_w",0.219722836129759
+"GBM (all features)",1,"LogRV_m",0.0270421153059574
+"GBM (all features)",1,"RSI_14",0.00389862171616865
+"GBM (all features)",1,"MACD",0.000613623370142758
+"GBM (all features)",1,"MACD_Signal",0
+"GBM (all features)",1,"MACD_Hist",0
+"GBM (all features)",1,"Stoch_K",0.0807201062813212
+"GBM (all features)",1,"Stoch_D",0.00770569304410891
+"GBM (all features)",1,"ROC_10",0
+"GBM (all features)",1,"Momentum_10",0
+"GBM (all features)",1,"CCI",0.00304467315071247
+"GBM (all features)",1,"Volume_SMA_5",0
+"GBM (all features)",1,"Volume_SMA_20",0.000270055290974059
+"GBM (all features)",1,"Volume_Ratio",0.00206651321971516
+"GBM (all features)",1,"OBV",0.000819685157055301
+"GBM (all features)",1,"VPT",0
+"GBM (all features)",1,"CMF",0
+"GBM (all features)",1,"Volume_ROC",0.00115796125946365
+"GBM (all features)",1,"DollarVolume",0
+"GBM (all features)",1,"Amihud",0
+"GBM (all features)",1,"RollSpread",8.84172437687922e-05
+"GBM (all features)",1,"PriceImpact",0
+"GBM (all features)",1,"KyleLambda",0
+"GBM (all features)",1,"IntradayVol",0.0274073184440727
+"GBM (all features)",1,"CLV",0.00448044637742934
+"GBM (all features)",1,"Gold",0.00113157326484273
+"GBM (all features)",1,"Gold_Return",0
+"GBM (all features)",1,"CrudeOil",0.000117954681144274
+"GBM (all features)",1,"CrudeOil_Return",0.00310183241061291
+"GBM (all features)",1,"SP500",0.000590717759692178
+"GBM (all features)",1,"SP500_Return",0
+"GBM (all features)",1,"EURUSD",0
+"GBM (all features)",1,"EURUSD_Return",0
+"GBM (all features)",1,"GBPUSD",0
+"GBM (all features)",1,"GBPUSD_Return",0
+"GBM (all features)",1,"Nikkei",0
+"GBM (all features)",1,"Nikkei_Return",0
+"GBM (all features)",1,"Mkt_Return",0
+"GBM (all features)",1,"BTC_Return",0.0322001748758099
+"GBM (all features)",1,"Mkt_Vol20",0
+"GBM (all features)",1,"Mkt_Trend50",0
+"LASSO + Huber",1,"Open_rel",0
+"LASSO + Huber",1,"High_rel",0
+"LASSO + Huber",1,"Low_rel",0
+"LASSO + Huber",1,"LogVolume",0.180766723901859
+"LASSO + Huber",1,"DayOfWeek",0.100248897841221
+"LASSO + Huber",1,"Quarter",0.0014522918773971
+"LASSO + Huber",1,"PriceChange",0
+"LASSO + Huber",1,"HL_Range",0
+"LASSO + Huber",1,"CO_Ratio",0
+"LASSO + Huber",1,"SMA_5",0.0304893875363506
+"LASSO + Huber",1,"EMA_12",0
+"LASSO + Huber",1,"EMA_26",0
+"LASSO + Huber",1,"SMA20_Slope",7.74028388316039e-05
+"LASSO + Huber",1,"TypicalPrice",0
+"LASSO + Huber",1,"RollSD_5",0.0108481353973248
+"LASSO + Huber",1,"RollSD_10",0
+"LASSO + Huber",1,"RollSD_20",0
+"LASSO + Huber",1,"ATR_14",0.00316353908025795
+"LASSO + Huber",1,"BB_Upper",0.0163122120850421
+"LASSO + Huber",1,"BB_Lower",0
+"LASSO + Huber",1,"BB_Width",0.00111367712480388
+"LASSO + Huber",1,"ParkinsonVol",0
+"LASSO + Huber",1,"LogRV_d",0.046058033881712
+"LASSO + Huber",1,"LogRV_w",0.0990331345239491
+"LASSO + Huber",1,"LogRV_m",0.26181740615551
+"LASSO + Huber",1,"RSI_14",0.108225274084413
+"LASSO + Huber",1,"MACD",0
+"LASSO + Huber",1,"MACD_Signal",0
+"LASSO + Huber",1,"MACD_Hist",0
+"LASSO + Huber",1,"Stoch_K",0
+"LASSO + Huber",1,"Stoch_D",0
+"LASSO + Huber",1,"ROC_10",0
+"LASSO + Huber",1,"Momentum_10",0
+"LASSO + Huber",1,"CCI",0
+"LASSO + Huber",1,"Volume_SMA_5",0.00851370607466019
+"LASSO + Huber",1,"Volume_SMA_20",0
+"LASSO + Huber",1,"Volume_Ratio",0
+"LASSO + Huber",1,"OBV",0
+"LASSO + Huber",1,"VPT",0
+"LASSO + Huber",1,"CMF",0
+"LASSO + Huber",1,"Volume_ROC",0.0623089162410501
+"LASSO + Huber",1,"DollarVolume",0.0423719024455729
+"LASSO + Huber",1,"Amihud",0
+"LASSO + Huber",1,"RollSpread",0
+"LASSO + Huber",1,"PriceImpact",0
+"LASSO + Huber",1,"KyleLambda",0
+"LASSO + Huber",1,"IntradayVol",0.0113243171149284
+"LASSO + Huber",1,"CLV",0
+"LASSO + Huber",1,"Gold",0
+"LASSO + Huber",1,"Gold_Return",0
+"LASSO + Huber",1,"CrudeOil",0
+"LASSO + Huber",1,"CrudeOil_Return",0
+"LASSO + Huber",1,"SP500",8.02312669006024e-06
+"LASSO + Huber",1,"SP500_Return",0
+"LASSO + Huber",1,"EURUSD",0
+"LASSO + Huber",1,"EURUSD_Return",0
+"LASSO + Huber",1,"GBPUSD",0.00976224219230667
+"LASSO + Huber",1,"GBPUSD_Return",0
+"LASSO + Huber",1,"Nikkei",0
+"LASSO + Huber",1,"Nikkei_Return",0
+"LASSO + Huber",1,"Mkt_Return",0
+"LASSO + Huber",1,"BTC_Return",0.00610477647612006
+"LASSO + Huber",1,"Mkt_Vol20",0
+"LASSO + Huber",1,"Mkt_Trend50",0
+"Adaptive LASSO + Huber",1,"Open_rel",0
+"Adaptive LASSO + Huber",1,"High_rel",0
+"Adaptive LASSO + Huber",1,"Low_rel",0
+"Adaptive LASSO + Huber",1,"LogVolume",0.0254792932401476
+"Adaptive LASSO + Huber",1,"DayOfWeek",0.163338337335524
+"Adaptive LASSO + Huber",1,"Quarter",0.00480860311358613
+"Adaptive LASSO + Huber",1,"PriceChange",0
+"Adaptive LASSO + Huber",1,"HL_Range",0
+"Adaptive LASSO + Huber",1,"CO_Ratio",0
+"Adaptive LASSO + Huber",1,"SMA_5",0.0201906485732702
+"Adaptive LASSO + Huber",1,"EMA_12",0
+"Adaptive LASSO + Huber",1,"EMA_26",0
+"Adaptive LASSO + Huber",1,"SMA20_Slope",0
+"Adaptive LASSO + Huber",1,"TypicalPrice",0
+"Adaptive LASSO + Huber",1,"RollSD_5",0
+"Adaptive LASSO + Huber",1,"RollSD_10",0
+"Adaptive LASSO + Huber",1,"RollSD_20",0
+"Adaptive LASSO + Huber",1,"ATR_14",8.86993406106398e-06
+"Adaptive LASSO + Huber",1,"BB_Upper",0.00610248351548747
+"Adaptive LASSO + Huber",1,"BB_Lower",0
+"Adaptive LASSO + Huber",1,"BB_Width",0
+"Adaptive LASSO + Huber",1,"ParkinsonVol",0.0152096375124826
+"Adaptive LASSO + Huber",1,"LogRV_d",0.09703091080091
+"Adaptive LASSO + Huber",1,"LogRV_w",0.131781986106079
+"Adaptive LASSO + Huber",1,"LogRV_m",0.230687266650191
+"Adaptive LASSO + Huber",1,"RSI_14",0.124113613825825
+"Adaptive LASSO + Huber",1,"MACD",0
+"Adaptive LASSO + Huber",1,"MACD_Signal",0
+"Adaptive LASSO + Huber",1,"MACD_Hist",0
+"Adaptive LASSO + Huber",1,"Stoch_K",0
+"Adaptive LASSO + Huber",1,"Stoch_D",0
+"Adaptive LASSO + Huber",1,"ROC_10",0
+"Adaptive LASSO + Huber",1,"Momentum_10",0
+"Adaptive LASSO + Huber",1,"CCI",0
+"Adaptive LASSO + Huber",1,"Volume_SMA_5",0
+"Adaptive LASSO + Huber",1,"Volume_SMA_20",0
+"Adaptive LASSO + Huber",1,"Volume_Ratio",0
+"Adaptive LASSO + Huber",1,"OBV",0
+"Adaptive LASSO + Huber",1,"VPT",0
+"Adaptive LASSO + Huber",1,"CMF",0
+"Adaptive LASSO + Huber",1,"Volume_ROC",0.114958547122116
+"Adaptive LASSO + Huber",1,"DollarVolume",0.0373844908482656
+"Adaptive LASSO + Huber",1,"Amihud",0
+"Adaptive LASSO + Huber",1,"RollSpread",0
+"Adaptive LASSO + Huber",1,"PriceImpact",0
+"Adaptive LASSO + Huber",1,"KyleLambda",0
+"Adaptive LASSO + Huber",1,"IntradayVol",0
+"Adaptive LASSO + Huber",1,"CLV",0
+"Adaptive LASSO + Huber",1,"Gold",0
+"Adaptive LASSO + Huber",1,"Gold_Return",0
+"Adaptive LASSO + Huber",1,"CrudeOil",0
+"Adaptive LASSO + Huber",1,"CrudeOil_Return",0
+"Adaptive LASSO + Huber",1,"SP500",0.00291398539568299
+"Adaptive LASSO + Huber",1,"SP500_Return",0
+"Adaptive LASSO + Huber",1,"EURUSD",0
+"Adaptive LASSO + Huber",1,"EURUSD_Return",0
+"Adaptive LASSO + Huber",1,"GBPUSD",0.0113675898522276
+"Adaptive LASSO + Huber",1,"GBPUSD_Return",0
+"Adaptive LASSO + Huber",1,"Nikkei",0
+"Adaptive LASSO + Huber",1,"Nikkei_Return",0
+"Adaptive LASSO + Huber",1,"Mkt_Return",0
+"Adaptive LASSO + Huber",1,"BTC_Return",0.0146237361741444
+"Adaptive LASSO + Huber",1,"Mkt_Vol20",0
+"Adaptive LASSO + Huber",1,"Mkt_Trend50",0
+"SCAD + Huber",1,"Open_rel",0
+"SCAD + Huber",1,"High_rel",0
+"SCAD + Huber",1,"Low_rel",0
+"SCAD + Huber",1,"LogVolume",0.0610802332373355
+"SCAD + Huber",1,"DayOfWeek",0.0669793066652813
+"SCAD + Huber",1,"Quarter",0.00337732473979968
+"SCAD + Huber",1,"PriceChange",0
+"SCAD + Huber",1,"HL_Range",0
+"SCAD + Huber",1,"CO_Ratio",0
+"SCAD + Huber",1,"SMA_5",0.0472159697339069
+"SCAD + Huber",1,"EMA_12",0
+"SCAD + Huber",1,"EMA_26",0
+"SCAD + Huber",1,"SMA20_Slope",0
+"SCAD + Huber",1,"TypicalPrice",0
+"SCAD + Huber",1,"RollSD_5",0
+"SCAD + Huber",1,"RollSD_10",0
+"SCAD + Huber",1,"RollSD_20",0.00180850384349333
+"SCAD + Huber",1,"ATR_14",0
+"SCAD + Huber",1,"BB_Upper",0.0270490921202512
+"SCAD + Huber",1,"BB_Lower",0
+"SCAD + Huber",1,"BB_Width",0
+"SCAD + Huber",1,"ParkinsonVol",0
+"SCAD + Huber",1,"LogRV_d",0.0305727949941814
+"SCAD + Huber",1,"LogRV_w",0.185967881524254
+"SCAD + Huber",1,"LogRV_m",0.0984568919799689
+"SCAD + Huber",1,"RSI_14",0.175313137678307
+"SCAD + Huber",1,"MACD",0
+"SCAD + Huber",1,"MACD_Signal",0
+"SCAD + Huber",1,"MACD_Hist",0.0529601980169384
+"SCAD + Huber",1,"Stoch_K",0
+"SCAD + Huber",1,"Stoch_D",0
+"SCAD + Huber",1,"ROC_10",0
+"SCAD + Huber",1,"Momentum_10",0.0982991836117921
+"SCAD + Huber",1,"CCI",0
+"SCAD + Huber",1,"Volume_SMA_5",3.59533403883423e-05
+"SCAD + Huber",1,"Volume_SMA_20",0.021661002352766
+"SCAD + Huber",1,"Volume_Ratio",0
+"SCAD + Huber",1,"OBV",0
+"SCAD + Huber",1,"VPT",0.00238695693373711
+"SCAD + Huber",1,"CMF",0
+"SCAD + Huber",1,"Volume_ROC",0.101066473524546
+"SCAD + Huber",1,"DollarVolume",0
+"SCAD + Huber",1,"Amihud",0
+"SCAD + Huber",1,"RollSpread",0
+"SCAD + Huber",1,"PriceImpact",0
+"SCAD + Huber",1,"KyleLambda",0
+"SCAD + Huber",1,"IntradayVol",0.00290108942308604
+"SCAD + Huber",1,"CLV",0.000417490164421746
+"SCAD + Huber",1,"Gold",0.000714302628025667
+"SCAD + Huber",1,"Gold_Return",0
+"SCAD + Huber",1,"CrudeOil",0
+"SCAD + Huber",1,"CrudeOil_Return",0
+"SCAD + Huber",1,"SP500",0.000842296048032393
+"SCAD + Huber",1,"SP500_Return",0
+"SCAD + Huber",1,"EURUSD",0
+"SCAD + Huber",1,"EURUSD_Return",0
+"SCAD + Huber",1,"GBPUSD",0.00853441306130931
+"SCAD + Huber",1,"GBPUSD_Return",0
+"SCAD + Huber",1,"Nikkei",0
+"SCAD + Huber",1,"Nikkei_Return",0
+"SCAD + Huber",1,"Mkt_Return",0
+"SCAD + Huber",1,"BTC_Return",0.0123595043781779
+"SCAD + Huber",1,"Mkt_Vol20",0
+"SCAD + Huber",1,"Mkt_Trend50",0
+"Forward AIC + Huber",1,"Open_rel",0
+"Forward AIC + Huber",1,"High_rel",0
+"Forward AIC + Huber",1,"Low_rel",0
+"Forward AIC + Huber",1,"LogVolume",0.107674744788311
+"Forward AIC + Huber",1,"DayOfWeek",0
+"Forward AIC + Huber",1,"Quarter",0
+"Forward AIC + Huber",1,"PriceChange",0
+"Forward AIC + Huber",1,"HL_Range",0
+"Forward AIC + Huber",1,"CO_Ratio",0
+"Forward AIC + Huber",1,"SMA_5",0
+"Forward AIC + Huber",1,"EMA_12",0
+"Forward AIC + Huber",1,"EMA_26",0
+"Forward AIC + Huber",1,"SMA20_Slope",0
+"Forward AIC + Huber",1,"TypicalPrice",0
+"Forward AIC + Huber",1,"RollSD_5",0
+"Forward AIC + Huber",1,"RollSD_10",0
+"Forward AIC + Huber",1,"RollSD_20",0
+"Forward AIC + Huber",1,"ATR_14",0
+"Forward AIC + Huber",1,"BB_Upper",0
+"Forward AIC + Huber",1,"BB_Lower",0
+"Forward AIC + Huber",1,"BB_Width",0
+"Forward AIC + Huber",1,"ParkinsonVol",0
+"Forward AIC + Huber",1,"LogRV_d",0
+"Forward AIC + Huber",1,"LogRV_w",0.778053178882763
+"Forward AIC + Huber",1,"LogRV_m",0
+"Forward AIC + Huber",1,"RSI_14",0
+"Forward AIC + Huber",1,"MACD",0
+"Forward AIC + Huber",1,"MACD_Signal",0
+"Forward AIC + Huber",1,"MACD_Hist",0
+"Forward AIC + Huber",1,"Stoch_K",0
+"Forward AIC + Huber",1,"Stoch_D",0
+"Forward AIC + Huber",1,"ROC_10",0
+"Forward AIC + Huber",1,"Momentum_10",0
+"Forward AIC + Huber",1,"CCI",0
+"Forward AIC + Huber",1,"Volume_SMA_5",0
+"Forward AIC + Huber",1,"Volume_SMA_20",0
+"Forward AIC + Huber",1,"Volume_Ratio",0
+"Forward AIC + Huber",1,"OBV",0
+"Forward AIC + Huber",1,"VPT",0
+"Forward AIC + Huber",1,"CMF",0
+"Forward AIC + Huber",1,"Volume_ROC",0
+"Forward AIC + Huber",1,"DollarVolume",0
+"Forward AIC + Huber",1,"Amihud",0
+"Forward AIC + Huber",1,"RollSpread",0
+"Forward AIC + Huber",1,"PriceImpact",0
+"Forward AIC + Huber",1,"KyleLambda",0
+"Forward AIC + Huber",1,"IntradayVol",0.114272076328926
+"Forward AIC + Huber",1,"CLV",0
+"Forward AIC + Huber",1,"Gold",0
+"Forward AIC + Huber",1,"Gold_Return",0
+"Forward AIC + Huber",1,"CrudeOil",0
+"Forward AIC + Huber",1,"CrudeOil_Return",0
+"Forward AIC + Huber",1,"SP500",0
+"Forward AIC + Huber",1,"SP500_Return",0
+"Forward AIC + Huber",1,"EURUSD",0
+"Forward AIC + Huber",1,"EURUSD_Return",0
+"Forward AIC + Huber",1,"GBPUSD",0
+"Forward AIC + Huber",1,"GBPUSD_Return",0
+"Forward AIC + Huber",1,"Nikkei",0
+"Forward AIC + Huber",1,"Nikkei_Return",0
+"Forward AIC + Huber",1,"Mkt_Return",0
+"Forward AIC + Huber",1,"BTC_Return",0
+"Forward AIC + Huber",1,"Mkt_Vol20",0
+"Forward AIC + Huber",1,"Mkt_Trend50",0
+"XGBoost (all features)",1,"Open_rel",0.000260186548394165
+"XGBoost (all features)",1,"High_rel",0.00121395115864394
+"XGBoost (all features)",1,"Low_rel",0
+"XGBoost (all features)",1,"LogVolume",0.0566432612190164
+"XGBoost (all features)",1,"DayOfWeek",0.349142195892893
+"XGBoost (all features)",1,"Quarter",0.00866470215982907
+"XGBoost (all features)",1,"PriceChange",0.00781011938102595
+"XGBoost (all features)",1,"HL_Range",0
+"XGBoost (all features)",1,"CO_Ratio",0
+"XGBoost (all features)",1,"SMA_5",0.00271865786337678
+"XGBoost (all features)",1,"EMA_12",0.0188516637226792
+"XGBoost (all features)",1,"EMA_26",0.00126288340913238
+"XGBoost (all features)",1,"SMA20_Slope",0.00381919974044917
+"XGBoost (all features)",1,"TypicalPrice",0
+"XGBoost (all features)",1,"RollSD_5",0.00927214301552963
+"XGBoost (all features)",1,"RollSD_10",0
+"XGBoost (all features)",1,"RollSD_20",0.00263239051251525
+"XGBoost (all features)",1,"ATR_14",0.0261306232270518
+"XGBoost (all features)",1,"BB_Upper",0
+"XGBoost (all features)",1,"BB_Lower",0
+"XGBoost (all features)",1,"BB_Width",0
+"XGBoost (all features)",1,"ParkinsonVol",0.0153602507213138
+"XGBoost (all features)",1,"LogRV_d",0.0264075318601189
+"XGBoost (all features)",1,"LogRV_w",0.280836768828765
+"XGBoost (all features)",1,"LogRV_m",0.0108156519647626
+"XGBoost (all features)",1,"RSI_14",0.00506961689683575
+"XGBoost (all features)",1,"MACD",0.00432322112088464
+"XGBoost (all features)",1,"MACD_Signal",0.00201560121756253
+"XGBoost (all features)",1,"MACD_Hist",0
+"XGBoost (all features)",1,"Stoch_K",0.0266539888649117
+"XGBoost (all features)",1,"Stoch_D",0.0119357891809181
+"XGBoost (all features)",1,"ROC_10",0.00259175131614358
+"XGBoost (all features)",1,"Momentum_10",0.0065380490961814
+"XGBoost (all features)",1,"CCI",0.0064822512708149
+"XGBoost (all features)",1,"Volume_SMA_5",0.00350747011835503
+"XGBoost (all features)",1,"Volume_SMA_20",0.00160759486284482
+"XGBoost (all features)",1,"Volume_Ratio",0.00456932270022399
+"XGBoost (all features)",1,"OBV",0.00421225684308793
+"XGBoost (all features)",1,"VPT",0
+"XGBoost (all features)",1,"CMF",0.000638488078071958
+"XGBoost (all features)",1,"Volume_ROC",0
+"XGBoost (all features)",1,"DollarVolume",0
+"XGBoost (all features)",1,"Amihud",0
+"XGBoost (all features)",1,"RollSpread",0
+"XGBoost (all features)",1,"PriceImpact",0.000785153372808588
+"XGBoost (all features)",1,"KyleLambda",0
+"XGBoost (all features)",1,"IntradayVol",0
+"XGBoost (all features)",1,"CLV",0.00197890041194004
+"XGBoost (all features)",1,"Gold",0.00160964616947952
+"XGBoost (all features)",1,"Gold_Return",2.37986297274325e-05
+"XGBoost (all features)",1,"CrudeOil",0
+"XGBoost (all features)",1,"CrudeOil_Return",0.00199411597793623
+"XGBoost (all features)",1,"SP500",0.00193494044137028
+"XGBoost (all features)",1,"SP500_Return",0
+"XGBoost (all features)",1,"EURUSD",0.0221513970021284
+"XGBoost (all features)",1,"EURUSD_Return",0
+"XGBoost (all features)",1,"GBPUSD",0.0167197670602015
+"XGBoost (all features)",1,"GBPUSD_Return",0.0144470776736554
+"XGBoost (all features)",1,"Nikkei",0.00210959508817268
+"XGBoost (all features)",1,"Nikkei_Return",0
+"XGBoost (all features)",1,"Mkt_Return",0.00746627938893947
+"XGBoost (all features)",1,"BTC_Return",0
+"XGBoost (all features)",1,"Mkt_Vol20",0.00723808102256394
+"XGBoost (all features)",1,"Mkt_Trend50",0.0195536649687431
+"Multi-Strategy + Huber (ours)",2,"Open_rel",0
+"Multi-Strategy + Huber (ours)",2,"High_rel",0
+"Multi-Strategy + Huber (ours)",2,"Low_rel",0
+"Multi-Strategy + Huber (ours)",2,"LogVolume",0.206271236296586
+"Multi-Strategy + Huber (ours)",2,"DayOfWeek",0.104071187248154
+"Multi-Strategy + Huber (ours)",2,"Quarter",0
+"Multi-Strategy + Huber (ours)",2,"PriceChange",0
+"Multi-Strategy + Huber (ours)",2,"HL_Range",0
+"Multi-Strategy + Huber (ours)",2,"CO_Ratio",0
+"Multi-Strategy + Huber (ours)",2,"SMA_5",0
+"Multi-Strategy + Huber (ours)",2,"EMA_12",0
+"Multi-Strategy + Huber (ours)",2,"EMA_26",0
+"Multi-Strategy + Huber (ours)",2,"SMA20_Slope",0
+"Multi-Strategy + Huber (ours)",2,"TypicalPrice",0
+"Multi-Strategy + Huber (ours)",2,"RollSD_5",0
+"Multi-Strategy + Huber (ours)",2,"RollSD_10",0
+"Multi-Strategy + Huber (ours)",2,"RollSD_20",0
+"Multi-Strategy + Huber (ours)",2,"ATR_14",0
+"Multi-Strategy + Huber (ours)",2,"BB_Upper",0
+"Multi-Strategy + Huber (ours)",2,"BB_Lower",0
+"Multi-Strategy + Huber (ours)",2,"BB_Width",0
+"Multi-Strategy + Huber (ours)",2,"ParkinsonVol",0
+"Multi-Strategy + Huber (ours)",2,"LogRV_d",0
+"Multi-Strategy + Huber (ours)",2,"LogRV_w",0.68965757645526
+"Multi-Strategy + Huber (ours)",2,"LogRV_m",0
+"Multi-Strategy + Huber (ours)",2,"RSI_14",0
+"Multi-Strategy + Huber (ours)",2,"MACD",0
+"Multi-Strategy + Huber (ours)",2,"MACD_Signal",0
+"Multi-Strategy + Huber (ours)",2,"MACD_Hist",0
+"Multi-Strategy + Huber (ours)",2,"Stoch_K",0
+"Multi-Strategy + Huber (ours)",2,"Stoch_D",0
+"Multi-Strategy + Huber (ours)",2,"ROC_10",0
+"Multi-Strategy + Huber (ours)",2,"Momentum_10",0
+"Multi-Strategy + Huber (ours)",2,"CCI",0
+"Multi-Strategy + Huber (ours)",2,"Volume_SMA_5",0
+"Multi-Strategy + Huber (ours)",2,"Volume_SMA_20",0
+"Multi-Strategy + Huber (ours)",2,"Volume_Ratio",0
+"Multi-Strategy + Huber (ours)",2,"OBV",0
+"Multi-Strategy + Huber (ours)",2,"VPT",0
+"Multi-Strategy + Huber (ours)",2,"CMF",0
+"Multi-Strategy + Huber (ours)",2,"Volume_ROC",0
+"Multi-Strategy + Huber (ours)",2,"DollarVolume",0
+"Multi-Strategy + Huber (ours)",2,"Amihud",0
+"Multi-Strategy + Huber (ours)",2,"RollSpread",0
+"Multi-Strategy + Huber (ours)",2,"PriceImpact",0
+"Multi-Strategy + Huber (ours)",2,"KyleLambda",0
+"Multi-Strategy + Huber (ours)",2,"IntradayVol",0
+"Multi-Strategy + Huber (ours)",2,"CLV",0
+"Multi-Strategy + Huber (ours)",2,"Gold",0
+"Multi-Strategy + Huber (ours)",2,"Gold_Return",0
+"Multi-Strategy + Huber (ours)",2,"CrudeOil",0
+"Multi-Strategy + Huber (ours)",2,"CrudeOil_Return",0
+"Multi-Strategy + Huber (ours)",2,"SP500",0
+"Multi-Strategy + Huber (ours)",2,"SP500_Return",0
+"Multi-Strategy + Huber (ours)",2,"EURUSD",0
+"Multi-Strategy + Huber (ours)",2,"EURUSD_Return",0
+"Multi-Strategy + Huber (ours)",2,"GBPUSD",0
+"Multi-Strategy + Huber (ours)",2,"GBPUSD_Return",0
+"Multi-Strategy + Huber (ours)",2,"Nikkei",0
+"Multi-Strategy + Huber (ours)",2,"Nikkei_Return",0
+"Multi-Strategy + Huber (ours)",2,"Mkt_Return",0
+"Multi-Strategy + Huber (ours)",2,"BTC_Return",0
+"Multi-Strategy + Huber (ours)",2,"Mkt_Vol20",0
+"Multi-Strategy + Huber (ours)",2,"Mkt_Trend50",0
+"Random Forest (all features)",2,"Open_rel",0.00851393848871137
+"Random Forest (all features)",2,"High_rel",0.0018740342270955
+"Random Forest (all features)",2,"Low_rel",0
+"Random Forest (all features)",2,"LogVolume",0.0148739706767121
+"Random Forest (all features)",2,"DayOfWeek",0.432703170403536
+"Random Forest (all features)",2,"Quarter",0
+"Random Forest (all features)",2,"PriceChange",0
+"Random Forest (all features)",2,"HL_Range",0
+"Random Forest (all features)",2,"CO_Ratio",0
+"Random Forest (all features)",2,"SMA_5",0.0147770601477806
+"Random Forest (all features)",2,"EMA_12",0.0189839751389712
+"Random Forest (all features)",2,"EMA_26",0
+"Random Forest (all features)",2,"SMA20_Slope",0
+"Random Forest (all features)",2,"TypicalPrice",0.00894082237628345
+"Random Forest (all features)",2,"RollSD_5",0.0140051629597813
+"Random Forest (all features)",2,"RollSD_10",0.0120373421144822
+"Random Forest (all features)",2,"RollSD_20",0.00239026256017808
+"Random Forest (all features)",2,"ATR_14",0.0175473933732847
+"Random Forest (all features)",2,"BB_Upper",0.00553968403296006
+"Random Forest (all features)",2,"BB_Lower",0
+"Random Forest (all features)",2,"BB_Width",0
+"Random Forest (all features)",2,"ParkinsonVol",0.0870530242013393
+"Random Forest (all features)",2,"LogRV_d",0.011272138447591
+"Random Forest (all features)",2,"LogRV_w",0.156364816351701
+"Random Forest (all features)",2,"LogRV_m",0.0506185439704636
+"Random Forest (all features)",2,"RSI_14",0.00985041670765205
+"Random Forest (all features)",2,"MACD",0.00511500028758941
+"Random Forest (all features)",2,"MACD_Signal",0
+"Random Forest (all features)",2,"MACD_Hist",0.00367842844293344
+"Random Forest (all features)",2,"Stoch_K",0.00686842911290342
+"Random Forest (all features)",2,"Stoch_D",0.00786004450079377
+"Random Forest (all features)",2,"ROC_10",0
+"Random Forest (all features)",2,"Momentum_10",0.0113790365882449
+"Random Forest (all features)",2,"CCI",0.00477038605760592
+"Random Forest (all features)",2,"Volume_SMA_5",0
+"Random Forest (all features)",2,"Volume_SMA_20",0.00132158264057823
+"Random Forest (all features)",2,"Volume_Ratio",0.00691790275880336
+"Random Forest (all features)",2,"OBV",0
+"Random Forest (all features)",2,"VPT",0.00345890437824409
+"Random Forest (all features)",2,"CMF",0
+"Random Forest (all features)",2,"Volume_ROC",0.00749225093760062
+"Random Forest (all features)",2,"DollarVolume",0
+"Random Forest (all features)",2,"Amihud",0
+"Random Forest (all features)",2,"RollSpread",0
+"Random Forest (all features)",2,"PriceImpact",0
+"Random Forest (all features)",2,"KyleLambda",0.00430458351227736
+"Random Forest (all features)",2,"IntradayVol",0.0113941581452431
+"Random Forest (all features)",2,"CLV",0
+"Random Forest (all features)",2,"Gold",0
+"Random Forest (all features)",2,"Gold_Return",0.0106827729048136
+"Random Forest (all features)",2,"CrudeOil",0.00164194454116932
+"Random Forest (all features)",2,"CrudeOil_Return",0
+"Random Forest (all features)",2,"SP500",0
+"Random Forest (all features)",2,"SP500_Return",0
+"Random Forest (all features)",2,"EURUSD",0.0109532964026133
+"Random Forest (all features)",2,"EURUSD_Return",0.00244034061170041
+"Random Forest (all features)",2,"GBPUSD",0
+"Random Forest (all features)",2,"GBPUSD_Return",0
+"Random Forest (all features)",2,"Nikkei",0
+"Random Forest (all features)",2,"Nikkei_Return",0
+"Random Forest (all features)",2,"Mkt_Return",0.00525171304050737
+"Random Forest (all features)",2,"BTC_Return",0.0126626305996693
+"Random Forest (all features)",2,"Mkt_Vol20",0.00511285762785817
+"Random Forest (all features)",2,"Mkt_Trend50",0.00934798073032748
+"ExtraTrees (all features)",2,"Open_rel",0
+"ExtraTrees (all features)",2,"High_rel",0.0159737416241682
+"ExtraTrees (all features)",2,"Low_rel",0
+"ExtraTrees (all features)",2,"LogVolume",0.0326911330385674
+"ExtraTrees (all features)",2,"DayOfWeek",0.183136436486248
+"ExtraTrees (all features)",2,"Quarter",0
+"ExtraTrees (all features)",2,"PriceChange",0
+"ExtraTrees (all features)",2,"HL_Range",0.00485792535269826
+"ExtraTrees (all features)",2,"CO_Ratio",0
+"ExtraTrees (all features)",2,"SMA_5",0.0203271377259127
+"ExtraTrees (all features)",2,"EMA_12",0.00789006671982937
+"ExtraTrees (all features)",2,"EMA_26",0.00931890855277881
+"ExtraTrees (all features)",2,"SMA20_Slope",0.00286622698812802
+"ExtraTrees (all features)",2,"TypicalPrice",0.0273087496428385
+"ExtraTrees (all features)",2,"RollSD_5",0.0117952566474473
+"ExtraTrees (all features)",2,"RollSD_10",0.0300544893430288
+"ExtraTrees (all features)",2,"RollSD_20",0.00351058137313229
+"ExtraTrees (all features)",2,"ATR_14",0.0855432772322993
+"ExtraTrees (all features)",2,"BB_Upper",0
+"ExtraTrees (all features)",2,"BB_Lower",0
+"ExtraTrees (all features)",2,"BB_Width",0.0180833403672357
+"ExtraTrees (all features)",2,"ParkinsonVol",0.0420930991655791
+"ExtraTrees (all features)",2,"LogRV_d",0.0568104886199419
+"ExtraTrees (all features)",2,"LogRV_w",0.0607668805936421
+"ExtraTrees (all features)",2,"LogRV_m",0.125374242454723
+"ExtraTrees (all features)",2,"RSI_14",0.00551030138146711
+"ExtraTrees (all features)",2,"MACD",0
+"ExtraTrees (all features)",2,"MACD_Signal",0
+"ExtraTrees (all features)",2,"MACD_Hist",0.00618303026586827
+"ExtraTrees (all features)",2,"Stoch_K",0.0148052362969619
+"ExtraTrees (all features)",2,"Stoch_D",0
+"ExtraTrees (all features)",2,"ROC_10",0.0217487246879946
+"ExtraTrees (all features)",2,"Momentum_10",0.0115142127468276
+"ExtraTrees (all features)",2,"CCI",0
+"ExtraTrees (all features)",2,"Volume_SMA_5",0.00896212908816677
+"ExtraTrees (all features)",2,"Volume_SMA_20",0.00732968548555114
+"ExtraTrees (all features)",2,"Volume_Ratio",0.00139836929541956
+"ExtraTrees (all features)",2,"OBV",0.00129244435918998
+"ExtraTrees (all features)",2,"VPT",0.0149091341879721
+"ExtraTrees (all features)",2,"CMF",0.00632069710965083
+"ExtraTrees (all features)",2,"Volume_ROC",0.00206164048826237
+"ExtraTrees (all features)",2,"DollarVolume",0.0341736259601094
+"ExtraTrees (all features)",2,"Amihud",0.00233727855851173
+"ExtraTrees (all features)",2,"RollSpread",0
+"ExtraTrees (all features)",2,"PriceImpact",0
+"ExtraTrees (all features)",2,"KyleLambda",0
+"ExtraTrees (all features)",2,"IntradayVol",0.0244441548175041
+"ExtraTrees (all features)",2,"CLV",0.000848891276218585
+"ExtraTrees (all features)",2,"Gold",0
+"ExtraTrees (all features)",2,"Gold_Return",0
+"ExtraTrees (all features)",2,"CrudeOil",0
+"ExtraTrees (all features)",2,"CrudeOil_Return",0.00653876347314197
+"ExtraTrees (all features)",2,"SP500",0
+"ExtraTrees (all features)",2,"SP500_Return",0
+"ExtraTrees (all features)",2,"EURUSD",0
+"ExtraTrees (all features)",2,"EURUSD_Return",0.00628768181755559
+"ExtraTrees (all features)",2,"GBPUSD",0
+"ExtraTrees (all features)",2,"GBPUSD_Return",0
+"ExtraTrees (all features)",2,"Nikkei",0
+"ExtraTrees (all features)",2,"Nikkei_Return",0
+"ExtraTrees (all features)",2,"Mkt_Return",0.0107619417628428
+"ExtraTrees (all features)",2,"BTC_Return",0.017626218731178
+"ExtraTrees (all features)",2,"Mkt_Vol20",0.0156667796626357
+"ExtraTrees (all features)",2,"Mkt_Trend50",0.0408770766187709
+"GBM (all features)",2,"Open_rel",0
+"GBM (all features)",2,"High_rel",0.00126753458209762
+"GBM (all features)",2,"Low_rel",0.000339502013897016
+"GBM (all features)",2,"LogVolume",0
+"GBM (all features)",2,"DayOfWeek",0.432887947173305
+"GBM (all features)",2,"Quarter",0
+"GBM (all features)",2,"PriceChange",0
+"GBM (all features)",2,"HL_Range",0.0162248760549947
+"GBM (all features)",2,"CO_Ratio",0.000170224993133381
+"GBM (all features)",2,"SMA_5",0.0355780793796296
+"GBM (all features)",2,"EMA_12",0.0135383225134307
+"GBM (all features)",2,"EMA_26",0.000928728670269481
+"GBM (all features)",2,"SMA20_Slope",6.11057541032461e-05
+"GBM (all features)",2,"TypicalPrice",0
+"GBM (all features)",2,"RollSD_5",0.00587893414075897
+"GBM (all features)",2,"RollSD_10",0.00214495517914147
+"GBM (all features)",2,"RollSD_20",0
+"GBM (all features)",2,"ATR_14",0.00013099116273649
+"GBM (all features)",2,"BB_Upper",0.00879009823760419
+"GBM (all features)",2,"BB_Lower",0.0059755619471866
+"GBM (all features)",2,"BB_Width",0.00800219393924891
+"GBM (all features)",2,"ParkinsonVol",0.0571993920449178
+"GBM (all features)",2,"LogRV_d",0.0700356056878007
+"GBM (all features)",2,"LogRV_w",0.115389984863979
+"GBM (all features)",2,"LogRV_m",0.0295646961338349
+"GBM (all features)",2,"RSI_14",0.00821329461789842
+"GBM (all features)",2,"MACD",0
+"GBM (all features)",2,"MACD_Signal",0.00125147720550072
+"GBM (all features)",2,"MACD_Hist",0
+"GBM (all features)",2,"Stoch_K",0.0369436799393731
+"GBM (all features)",2,"Stoch_D",0
+"GBM (all features)",2,"ROC_10",0.00106433055702233
+"GBM (all features)",2,"Momentum_10",0
+"GBM (all features)",2,"CCI",0.015477742563579
+"GBM (all features)",2,"Volume_SMA_5",0.000321058361428234
+"GBM (all features)",2,"Volume_SMA_20",0
+"GBM (all features)",2,"Volume_Ratio",0.000697228288847119
+"GBM (all features)",2,"OBV",0
+"GBM (all features)",2,"VPT",0.000882704167503572
+"GBM (all features)",2,"CMF",0
+"GBM (all features)",2,"Volume_ROC",0.000920476040353934
+"GBM (all features)",2,"DollarVolume",0
+"GBM (all features)",2,"Amihud",0
+"GBM (all features)",2,"RollSpread",0
+"GBM (all features)",2,"PriceImpact",0
+"GBM (all features)",2,"KyleLambda",0
+"GBM (all features)",2,"IntradayVol",0.0140771341674179
+"GBM (all features)",2,"CLV",0.0021346940159267
+"GBM (all features)",2,"Gold",0
+"GBM (all features)",2,"Gold_Return",0.00586561671340422
+"GBM (all features)",2,"CrudeOil",0.00151635601890279
+"GBM (all features)",2,"CrudeOil_Return",0
+"GBM (all features)",2,"SP500",0.00656051592840845
+"GBM (all features)",2,"SP500_Return",0.0130183119098394
+"GBM (all features)",2,"EURUSD",0
+"GBM (all features)",2,"EURUSD_Return",0.0243558211282493
+"GBM (all features)",2,"GBPUSD",0
+"GBM (all features)",2,"GBPUSD_Return",0.00547616561017599
+"GBM (all features)",2,"Nikkei",0
+"GBM (all features)",2,"Nikkei_Return",0
+"GBM (all features)",2,"Mkt_Return",0
+"GBM (all features)",2,"BTC_Return",0.00646873908122375
+"GBM (all features)",2,"Mkt_Vol20",0
+"GBM (all features)",2,"Mkt_Trend50",0.0506459192128745
+"LASSO + Huber",2,"Open_rel",0
+"LASSO + Huber",2,"High_rel",0
+"LASSO + Huber",2,"Low_rel",0
+"LASSO + Huber",2,"LogVolume",0.0757247586433009
+"LASSO + Huber",2,"DayOfWeek",0.179465297662564
+"LASSO + Huber",2,"Quarter",0
+"LASSO + Huber",2,"PriceChange",0
+"LASSO + Huber",2,"HL_Range",0
+"LASSO + Huber",2,"CO_Ratio",0
+"LASSO + Huber",2,"SMA_5",0.00138983710814817
+"LASSO + Huber",2,"EMA_12",0
+"LASSO + Huber",2,"EMA_26",0
+"LASSO + Huber",2,"SMA20_Slope",0
+"LASSO + Huber",2,"TypicalPrice",0
+"LASSO + Huber",2,"RollSD_5",0.00539601000125471
+"LASSO + Huber",2,"RollSD_10",0
+"LASSO + Huber",2,"RollSD_20",0
+"LASSO + Huber",2,"ATR_14",0.0345777370443185
+"LASSO + Huber",2,"BB_Upper",0.0186517360204115
+"LASSO + Huber",2,"BB_Lower",0
+"LASSO + Huber",2,"BB_Width",0.00266487956521182
+"LASSO + Huber",2,"ParkinsonVol",0.00118717661002491
+"LASSO + Huber",2,"LogRV_d",0.063642742113141
+"LASSO + Huber",2,"LogRV_w",0.185382264897054
+"LASSO + Huber",2,"LogRV_m",0.218347184242667
+"LASSO + Huber",2,"RSI_14",0.0941830058888816
+"LASSO + Huber",2,"MACD",0
+"LASSO + Huber",2,"MACD_Signal",0
+"LASSO + Huber",2,"MACD_Hist",0
+"LASSO + Huber",2,"Stoch_K",0
+"LASSO + Huber",2,"Stoch_D",0
+"LASSO + Huber",2,"ROC_10",0
+"LASSO + Huber",2,"Momentum_10",0
+"LASSO + Huber",2,"CCI",0
+"LASSO + Huber",2,"Volume_SMA_5",0.0166738382246151
+"LASSO + Huber",2,"Volume_SMA_20",0
+"LASSO + Huber",2,"Volume_Ratio",0
+"LASSO + Huber",2,"OBV",0
+"LASSO + Huber",2,"VPT",0
+"LASSO + Huber",2,"CMF",0
+"LASSO + Huber",2,"Volume_ROC",0.0326565880514396
+"LASSO + Huber",2,"DollarVolume",0.00344530064795733
+"LASSO + Huber",2,"Amihud",0
+"LASSO + Huber",2,"RollSpread",0
+"LASSO + Huber",2,"PriceImpact",0
+"LASSO + Huber",2,"KyleLambda",0
+"LASSO + Huber",2,"IntradayVol",0.0563369838811889
+"LASSO + Huber",2,"CLV",0
+"LASSO + Huber",2,"Gold",0
+"LASSO + Huber",2,"Gold_Return",0
+"LASSO + Huber",2,"CrudeOil",0
+"LASSO + Huber",2,"CrudeOil_Return",0
+"LASSO + Huber",2,"SP500",0
+"LASSO + Huber",2,"SP500_Return",0.000486265824952405
+"LASSO + Huber",2,"EURUSD",0
+"LASSO + Huber",2,"EURUSD_Return",0
+"LASSO + Huber",2,"GBPUSD",0.00415382772344463
+"LASSO + Huber",2,"GBPUSD_Return",0
+"LASSO + Huber",2,"Nikkei",0
+"LASSO + Huber",2,"Nikkei_Return",0
+"LASSO + Huber",2,"Mkt_Return",0
+"LASSO + Huber",2,"BTC_Return",0.00563456584942336
+"LASSO + Huber",2,"Mkt_Vol20",0
+"LASSO + Huber",2,"Mkt_Trend50",0
+"Adaptive LASSO + Huber",2,"Open_rel",0
+"Adaptive LASSO + Huber",2,"High_rel",0
+"Adaptive LASSO + Huber",2,"Low_rel",0
+"Adaptive LASSO + Huber",2,"LogVolume",0.0740091966954789
+"Adaptive LASSO + Huber",2,"DayOfWeek",0.112414581342873
+"Adaptive LASSO + Huber",2,"Quarter",0
+"Adaptive LASSO + Huber",2,"PriceChange",0
+"Adaptive LASSO + Huber",2,"HL_Range",0
+"Adaptive LASSO + Huber",2,"CO_Ratio",0
+"Adaptive LASSO + Huber",2,"SMA_5",0.0360866836764731
+"Adaptive LASSO + Huber",2,"EMA_12",0
+"Adaptive LASSO + Huber",2,"EMA_26",0
+"Adaptive LASSO + Huber",2,"SMA20_Slope",0.0013228619498871
+"Adaptive LASSO + Huber",2,"TypicalPrice",0
+"Adaptive LASSO + Huber",2,"RollSD_5",0
+"Adaptive LASSO + Huber",2,"RollSD_10",0
+"Adaptive LASSO + Huber",2,"RollSD_20",0
+"Adaptive LASSO + Huber",2,"ATR_14",0.0389432348794573
+"Adaptive LASSO + Huber",2,"BB_Upper",0.006253382562833
+"Adaptive LASSO + Huber",2,"BB_Lower",0
+"Adaptive LASSO + Huber",2,"BB_Width",0
+"Adaptive LASSO + Huber",2,"ParkinsonVol",0.0295097933667095
+"Adaptive LASSO + Huber",2,"LogRV_d",0.194731129269031
+"Adaptive LASSO + Huber",2,"LogRV_w",0.208898289381935
+"Adaptive LASSO + Huber",2,"LogRV_m",0.131092547872247
+"Adaptive LASSO + Huber",2,"RSI_14",0.111920523186719
+"Adaptive LASSO + Huber",2,"MACD",0
+"Adaptive LASSO + Huber",2,"MACD_Signal",0
+"Adaptive LASSO + Huber",2,"MACD_Hist",0
+"Adaptive LASSO + Huber",2,"Stoch_K",0
+"Adaptive LASSO + Huber",2,"Stoch_D",0
+"Adaptive LASSO + Huber",2,"ROC_10",0
+"Adaptive LASSO + Huber",2,"Momentum_10",0
+"Adaptive LASSO + Huber",2,"CCI",0
+"Adaptive LASSO + Huber",2,"Volume_SMA_5",0.0109752520979325
+"Adaptive LASSO + Huber",2,"Volume_SMA_20",0
+"Adaptive LASSO + Huber",2,"Volume_Ratio",0
+"Adaptive LASSO + Huber",2,"OBV",0
+"Adaptive LASSO + Huber",2,"VPT",0
+"Adaptive LASSO + Huber",2,"CMF",0
+"Adaptive LASSO + Huber",2,"Volume_ROC",0.0346237426384451
+"Adaptive LASSO + Huber",2,"DollarVolume",0
+"Adaptive LASSO + Huber",2,"Amihud",0
+"Adaptive LASSO + Huber",2,"RollSpread",0
+"Adaptive LASSO + Huber",2,"PriceImpact",0
+"Adaptive LASSO + Huber",2,"KyleLambda",0
+"Adaptive LASSO + Huber",2,"IntradayVol",0
+"Adaptive LASSO + Huber",2,"CLV",0
+"Adaptive LASSO + Huber",2,"Gold",0
+"Adaptive LASSO + Huber",2,"Gold_Return",0
+"Adaptive LASSO + Huber",2,"CrudeOil",0
+"Adaptive LASSO + Huber",2,"CrudeOil_Return",0
+"Adaptive LASSO + Huber",2,"SP500",0
+"Adaptive LASSO + Huber",2,"SP500_Return",0
+"Adaptive LASSO + Huber",2,"EURUSD",0
+"Adaptive LASSO + Huber",2,"EURUSD_Return",0
+"Adaptive LASSO + Huber",2,"GBPUSD",0.00686528457567982
+"Adaptive LASSO + Huber",2,"GBPUSD_Return",0
+"Adaptive LASSO + Huber",2,"Nikkei",0
+"Adaptive LASSO + Huber",2,"Nikkei_Return",0
+"Adaptive LASSO + Huber",2,"Mkt_Return",0
+"Adaptive LASSO + Huber",2,"BTC_Return",0.00235349650429852
+"Adaptive LASSO + Huber",2,"Mkt_Vol20",0
+"Adaptive LASSO + Huber",2,"Mkt_Trend50",0
+"SCAD + Huber",2,"Open_rel",0
+"SCAD + Huber",2,"High_rel",0
+"SCAD + Huber",2,"Low_rel",0
+"SCAD + Huber",2,"LogVolume",0.11680710810191
+"SCAD + Huber",2,"DayOfWeek",0.092979922475787
+"SCAD + Huber",2,"Quarter",0
+"SCAD + Huber",2,"PriceChange",0
+"SCAD + Huber",2,"HL_Range",0
+"SCAD + Huber",2,"CO_Ratio",0
+"SCAD + Huber",2,"SMA_5",0.0571530839802174
+"SCAD + Huber",2,"EMA_12",0
+"SCAD + Huber",2,"EMA_26",0
+"SCAD + Huber",2,"SMA20_Slope",0
+"SCAD + Huber",2,"TypicalPrice",0
+"SCAD + Huber",2,"RollSD_5",0.00442046336218932
+"SCAD + Huber",2,"RollSD_10",0
+"SCAD + Huber",2,"RollSD_20",0.0136888970188031
+"SCAD + Huber",2,"ATR_14",0
+"SCAD + Huber",2,"BB_Upper",0.0125031867534701
+"SCAD + Huber",2,"BB_Lower",0
+"SCAD + Huber",2,"BB_Width",0
+"SCAD + Huber",2,"ParkinsonVol",0.0231672391943802
+"SCAD + Huber",2,"LogRV_d",0.0614041752713405
+"SCAD + Huber",2,"LogRV_w",0.143087787902316
+"SCAD + Huber",2,"LogRV_m",0.190544007835839
+"SCAD + Huber",2,"RSI_14",0.0865184795297857
+"SCAD + Huber",2,"MACD",0
+"SCAD + Huber",2,"MACD_Signal",0
+"SCAD + Huber",2,"MACD_Hist",0.0657936097584338
+"SCAD + Huber",2,"Stoch_K",0
+"SCAD + Huber",2,"Stoch_D",0
+"SCAD + Huber",2,"ROC_10",0
+"SCAD + Huber",2,"Momentum_10",0.0262498200716654
+"SCAD + Huber",2,"CCI",0
+"SCAD + Huber",2,"Volume_SMA_5",0.00142383522263383
+"SCAD + Huber",2,"Volume_SMA_20",0.0343417266049615
+"SCAD + Huber",2,"Volume_Ratio",0
+"SCAD + Huber",2,"OBV",0
+"SCAD + Huber",2,"VPT",0.00686333114713177
+"SCAD + Huber",2,"CMF",0
+"SCAD + Huber",2,"Volume_ROC",0.0224607726289968
+"SCAD + Huber",2,"DollarVolume",0
+"SCAD + Huber",2,"Amihud",0
+"SCAD + Huber",2,"RollSpread",0
+"SCAD + Huber",2,"PriceImpact",0
+"SCAD + Huber",2,"KyleLambda",0
+"SCAD + Huber",2,"IntradayVol",0.00941938052203346
+"SCAD + Huber",2,"CLV",0.00516590840713703
+"SCAD + Huber",2,"Gold",0
+"SCAD + Huber",2,"Gold_Return",0
+"SCAD + Huber",2,"CrudeOil",0
+"SCAD + Huber",2,"CrudeOil_Return",0
+"SCAD + Huber",2,"SP500",0.00533290443297314
+"SCAD + Huber",2,"SP500_Return",0
+"SCAD + Huber",2,"EURUSD",0
+"SCAD + Huber",2,"EURUSD_Return",0
+"SCAD + Huber",2,"GBPUSD",0.0101951573136125
+"SCAD + Huber",2,"GBPUSD_Return",0
+"SCAD + Huber",2,"Nikkei",0
+"SCAD + Huber",2,"Nikkei_Return",0
+"SCAD + Huber",2,"Mkt_Return",0
+"SCAD + Huber",2,"BTC_Return",0.0104792024643824
+"SCAD + Huber",2,"Mkt_Vol20",0
+"SCAD + Huber",2,"Mkt_Trend50",0
+"Forward AIC + Huber",2,"Open_rel",0
+"Forward AIC + Huber",2,"High_rel",0
+"Forward AIC + Huber",2,"Low_rel",0
+"Forward AIC + Huber",2,"LogVolume",0.123828156008195
+"Forward AIC + Huber",2,"DayOfWeek",0
+"Forward AIC + Huber",2,"Quarter",0
+"Forward AIC + Huber",2,"PriceChange",0
+"Forward AIC + Huber",2,"HL_Range",0
+"Forward AIC + Huber",2,"CO_Ratio",0
+"Forward AIC + Huber",2,"SMA_5",0
+"Forward AIC + Huber",2,"EMA_12",0
+"Forward AIC + Huber",2,"EMA_26",0
+"Forward AIC + Huber",2,"SMA20_Slope",0
+"Forward AIC + Huber",2,"TypicalPrice",0
+"Forward AIC + Huber",2,"RollSD_5",0
+"Forward AIC + Huber",2,"RollSD_10",0
+"Forward AIC + Huber",2,"RollSD_20",0
+"Forward AIC + Huber",2,"ATR_14",0
+"Forward AIC + Huber",2,"BB_Upper",0
+"Forward AIC + Huber",2,"BB_Lower",0
+"Forward AIC + Huber",2,"BB_Width",0
+"Forward AIC + Huber",2,"ParkinsonVol",0
+"Forward AIC + Huber",2,"LogRV_d",0
+"Forward AIC + Huber",2,"LogRV_w",0.79261943120018
+"Forward AIC + Huber",2,"LogRV_m",0
+"Forward AIC + Huber",2,"RSI_14",0
+"Forward AIC + Huber",2,"MACD",0
+"Forward AIC + Huber",2,"MACD_Signal",0
+"Forward AIC + Huber",2,"MACD_Hist",0
+"Forward AIC + Huber",2,"Stoch_K",0
+"Forward AIC + Huber",2,"Stoch_D",0
+"Forward AIC + Huber",2,"ROC_10",0
+"Forward AIC + Huber",2,"Momentum_10",0
+"Forward AIC + Huber",2,"CCI",0
+"Forward AIC + Huber",2,"Volume_SMA_5",0
+"Forward AIC + Huber",2,"Volume_SMA_20",0
+"Forward AIC + Huber",2,"Volume_Ratio",0
+"Forward AIC + Huber",2,"OBV",0
+"Forward AIC + Huber",2,"VPT",0
+"Forward AIC + Huber",2,"CMF",0
+"Forward AIC + Huber",2,"Volume_ROC",0
+"Forward AIC + Huber",2,"DollarVolume",0
+"Forward AIC + Huber",2,"Amihud",0
+"Forward AIC + Huber",2,"RollSpread",0
+"Forward AIC + Huber",2,"PriceImpact",0
+"Forward AIC + Huber",2,"KyleLambda",0
+"Forward AIC + Huber",2,"IntradayVol",0.0835524127916246
+"Forward AIC + Huber",2,"CLV",0
+"Forward AIC + Huber",2,"Gold",0
+"Forward AIC + Huber",2,"Gold_Return",0
+"Forward AIC + Huber",2,"CrudeOil",0
+"Forward AIC + Huber",2,"CrudeOil_Return",0
+"Forward AIC + Huber",2,"SP500",0
+"Forward AIC + Huber",2,"SP500_Return",0
+"Forward AIC + Huber",2,"EURUSD",0
+"Forward AIC + Huber",2,"EURUSD_Return",0
+"Forward AIC + Huber",2,"GBPUSD",0
+"Forward AIC + Huber",2,"GBPUSD_Return",0
+"Forward AIC + Huber",2,"Nikkei",0
+"Forward AIC + Huber",2,"Nikkei_Return",0
+"Forward AIC + Huber",2,"Mkt_Return",0
+"Forward AIC + Huber",2,"BTC_Return",0
+"Forward AIC + Huber",2,"Mkt_Vol20",0
+"Forward AIC + Huber",2,"Mkt_Trend50",0
+"XGBoost (all features)",2,"Open_rel",0.00322387465352428
+"XGBoost (all features)",2,"High_rel",0.00272359199032646
+"XGBoost (all features)",2,"Low_rel",0.000343286561142804
+"XGBoost (all features)",2,"LogVolume",0.0112340625053487
+"XGBoost (all features)",2,"DayOfWeek",0.321865943245885
+"XGBoost (all features)",2,"Quarter",0
+"XGBoost (all features)",2,"PriceChange",0
+"XGBoost (all features)",2,"HL_Range",0
+"XGBoost (all features)",2,"CO_Ratio",0
+"XGBoost (all features)",2,"SMA_5",0.030853166534205
+"XGBoost (all features)",2,"EMA_12",0.0354443265573284
+"XGBoost (all features)",2,"EMA_26",0.0114511778843118
+"XGBoost (all features)",2,"SMA20_Slope",0.00708115345481799
+"XGBoost (all features)",2,"TypicalPrice",0.00120324396242906
+"XGBoost (all features)",2,"RollSD_5",0.00449505420754959
+"XGBoost (all features)",2,"RollSD_10",0.00431967776870498
+"XGBoost (all features)",2,"RollSD_20",0.0103942660138229
+"XGBoost (all features)",2,"ATR_14",0.0045471850476076
+"XGBoost (all features)",2,"BB_Upper",0.0099141446525463
+"XGBoost (all features)",2,"BB_Lower",0.00261758968961412
+"XGBoost (all features)",2,"BB_Width",0.00381689376808373
+"XGBoost (all features)",2,"ParkinsonVol",0.0400875137493297
+"XGBoost (all features)",2,"LogRV_d",0.0158804299544742
+"XGBoost (all features)",2,"LogRV_w",0.196798065091139
+"XGBoost (all features)",2,"LogRV_m",0.0669919360344391
+"XGBoost (all features)",2,"RSI_14",0.00672735866835351
+"XGBoost (all features)",2,"MACD",0
+"XGBoost (all features)",2,"MACD_Signal",0
+"XGBoost (all features)",2,"MACD_Hist",0
+"XGBoost (all features)",2,"Stoch_K",0.052499117906723
+"XGBoost (all features)",2,"Stoch_D",0
+"XGBoost (all features)",2,"ROC_10",0
+"XGBoost (all features)",2,"Momentum_10",0
+"XGBoost (all features)",2,"CCI",0
+"XGBoost (all features)",2,"Volume_SMA_5",0
+"XGBoost (all features)",2,"Volume_SMA_20",0
+"XGBoost (all features)",2,"Volume_Ratio",0.0122479417080863
+"XGBoost (all features)",2,"OBV",0.00391927220380061
+"XGBoost (all features)",2,"VPT",0
+"XGBoost (all features)",2,"CMF",0
+"XGBoost (all features)",2,"Volume_ROC",0
+"XGBoost (all features)",2,"DollarVolume",0.00273682585449453
+"XGBoost (all features)",2,"Amihud",0
+"XGBoost (all features)",2,"RollSpread",0.00716496164328245
+"XGBoost (all features)",2,"PriceImpact",0
+"XGBoost (all features)",2,"KyleLambda",0
+"XGBoost (all features)",2,"IntradayVol",0
+"XGBoost (all features)",2,"CLV",0
+"XGBoost (all features)",2,"Gold",0
+"XGBoost (all features)",2,"Gold_Return",0
+"XGBoost (all features)",2,"CrudeOil",0
+"XGBoost (all features)",2,"CrudeOil_Return",0.00585737518999331
+"XGBoost (all features)",2,"SP500",0.00741735079056906
+"XGBoost (all features)",2,"SP500_Return",0.0165654004352939
+"XGBoost (all features)",2,"EURUSD",0.00121735035213959
+"XGBoost (all features)",2,"EURUSD_Return",0
+"XGBoost (all features)",2,"GBPUSD",0.0157105208945879
+"XGBoost (all features)",2,"GBPUSD_Return",0.0182769106108749
+"XGBoost (all features)",2,"Nikkei",0
+"XGBoost (all features)",2,"Nikkei_Return",0.0012683283905173
+"XGBoost (all features)",2,"Mkt_Return",0.0297738261139146
+"XGBoost (all features)",2,"BTC_Return",0.00968481629237833
+"XGBoost (all features)",2,"Mkt_Vol20",0
+"XGBoost (all features)",2,"Mkt_Trend50",0.0236460596183601
+"Multi-Strategy + Huber (ours)",3,"Open_rel",0
+"Multi-Strategy + Huber (ours)",3,"High_rel",0
+"Multi-Strategy + Huber (ours)",3,"Low_rel",0
+"Multi-Strategy + Huber (ours)",3,"LogVolume",0.226014409400205
+"Multi-Strategy + Huber (ours)",3,"DayOfWeek",0.103720378891497
+"Multi-Strategy + Huber (ours)",3,"Quarter",0
+"Multi-Strategy + Huber (ours)",3,"PriceChange",0
+"Multi-Strategy + Huber (ours)",3,"HL_Range",0
+"Multi-Strategy + Huber (ours)",3,"CO_Ratio",0
+"Multi-Strategy + Huber (ours)",3,"SMA_5",0
+"Multi-Strategy + Huber (ours)",3,"EMA_12",0
+"Multi-Strategy + Huber (ours)",3,"EMA_26",0
+"Multi-Strategy + Huber (ours)",3,"SMA20_Slope",0
+"Multi-Strategy + Huber (ours)",3,"TypicalPrice",0
+"Multi-Strategy + Huber (ours)",3,"RollSD_5",0
+"Multi-Strategy + Huber (ours)",3,"RollSD_10",0
+"Multi-Strategy + Huber (ours)",3,"RollSD_20",0
+"Multi-Strategy + Huber (ours)",3,"ATR_14",0
+"Multi-Strategy + Huber (ours)",3,"BB_Upper",0
+"Multi-Strategy + Huber (ours)",3,"BB_Lower",0
+"Multi-Strategy + Huber (ours)",3,"BB_Width",0
+"Multi-Strategy + Huber (ours)",3,"ParkinsonVol",0
+"Multi-Strategy + Huber (ours)",3,"LogRV_d",0
+"Multi-Strategy + Huber (ours)",3,"LogRV_w",0.670265211708298
+"Multi-Strategy + Huber (ours)",3,"LogRV_m",0
+"Multi-Strategy + Huber (ours)",3,"RSI_14",0
+"Multi-Strategy + Huber (ours)",3,"MACD",0
+"Multi-Strategy + Huber (ours)",3,"MACD_Signal",0
+"Multi-Strategy + Huber (ours)",3,"MACD_Hist",0
+"Multi-Strategy + Huber (ours)",3,"Stoch_K",0
+"Multi-Strategy + Huber (ours)",3,"Stoch_D",0
+"Multi-Strategy + Huber (ours)",3,"ROC_10",0
+"Multi-Strategy + Huber (ours)",3,"Momentum_10",0
+"Multi-Strategy + Huber (ours)",3,"CCI",0
+"Multi-Strategy + Huber (ours)",3,"Volume_SMA_5",0
+"Multi-Strategy + Huber (ours)",3,"Volume_SMA_20",0
+"Multi-Strategy + Huber (ours)",3,"Volume_Ratio",0
+"Multi-Strategy + Huber (ours)",3,"OBV",0
+"Multi-Strategy + Huber (ours)",3,"VPT",0
+"Multi-Strategy + Huber (ours)",3,"CMF",0
+"Multi-Strategy + Huber (ours)",3,"Volume_ROC",0
+"Multi-Strategy + Huber (ours)",3,"DollarVolume",0
+"Multi-Strategy + Huber (ours)",3,"Amihud",0
+"Multi-Strategy + Huber (ours)",3,"RollSpread",0
+"Multi-Strategy + Huber (ours)",3,"PriceImpact",0
+"Multi-Strategy + Huber (ours)",3,"KyleLambda",0
+"Multi-Strategy + Huber (ours)",3,"IntradayVol",0
+"Multi-Strategy + Huber (ours)",3,"CLV",0
+"Multi-Strategy + Huber (ours)",3,"Gold",0
+"Multi-Strategy + Huber (ours)",3,"Gold_Return",0
+"Multi-Strategy + Huber (ours)",3,"CrudeOil",0
+"Multi-Strategy + Huber (ours)",3,"CrudeOil_Return",0
+"Multi-Strategy + Huber (ours)",3,"SP500",0
+"Multi-Strategy + Huber (ours)",3,"SP500_Return",0
+"Multi-Strategy + Huber (ours)",3,"EURUSD",0
+"Multi-Strategy + Huber (ours)",3,"EURUSD_Return",0
+"Multi-Strategy + Huber (ours)",3,"GBPUSD",0
+"Multi-Strategy + Huber (ours)",3,"GBPUSD_Return",0
+"Multi-Strategy + Huber (ours)",3,"Nikkei",0
+"Multi-Strategy + Huber (ours)",3,"Nikkei_Return",0
+"Multi-Strategy + Huber (ours)",3,"Mkt_Return",0
+"Multi-Strategy + Huber (ours)",3,"BTC_Return",0
+"Multi-Strategy + Huber (ours)",3,"Mkt_Vol20",0
+"Multi-Strategy + Huber (ours)",3,"Mkt_Trend50",0
+"Random Forest (all features)",3,"Open_rel",0.00406630380106677
+"Random Forest (all features)",3,"High_rel",0.00231779442942002
+"Random Forest (all features)",3,"Low_rel",0
+"Random Forest (all features)",3,"LogVolume",0.0387850228937923
+"Random Forest (all features)",3,"DayOfWeek",0.398767778636856
+"Random Forest (all features)",3,"Quarter",0.00634725834700023
+"Random Forest (all features)",3,"PriceChange",0
+"Random Forest (all features)",3,"HL_Range",0.000209438755374315
+"Random Forest (all features)",3,"CO_Ratio",0.00623554091335259
+"Random Forest (all features)",3,"SMA_5",0.0158709157799042
+"Random Forest (all features)",3,"EMA_12",0.00993643537747941
+"Random Forest (all features)",3,"EMA_26",0
+"Random Forest (all features)",3,"SMA20_Slope",0
+"Random Forest (all features)",3,"TypicalPrice",0.00180242228973754
+"Random Forest (all features)",3,"RollSD_5",0
+"Random Forest (all features)",3,"RollSD_10",0.0115903803168912
+"Random Forest (all features)",3,"RollSD_20",0.00570164422898352
+"Random Forest (all features)",3,"ATR_14",0.0412980188306699
+"Random Forest (all features)",3,"BB_Upper",0.0168296467372587
+"Random Forest (all features)",3,"BB_Lower",0
+"Random Forest (all features)",3,"BB_Width",0.00257847791720105
+"Random Forest (all features)",3,"ParkinsonVol",0.105125015173278
+"Random Forest (all features)",3,"LogRV_d",0.0192943637550296
+"Random Forest (all features)",3,"LogRV_w",0.110155497703986
+"Random Forest (all features)",3,"LogRV_m",0.030416529258162
+"Random Forest (all features)",3,"RSI_14",0.00381977204406771
+"Random Forest (all features)",3,"MACD",0
+"Random Forest (all features)",3,"MACD_Signal",0.000958894591056675
+"Random Forest (all features)",3,"MACD_Hist",0.00274536697149605
+"Random Forest (all features)",3,"Stoch_K",0.0111973435631885
+"Random Forest (all features)",3,"Stoch_D",0.00711420205555856
+"Random Forest (all features)",3,"ROC_10",0
+"Random Forest (all features)",3,"Momentum_10",0.0124457897376381
+"Random Forest (all features)",3,"CCI",0.00706921434801807
+"Random Forest (all features)",3,"Volume_SMA_5",0
+"Random Forest (all features)",3,"Volume_SMA_20",0.000542299674214581
+"Random Forest (all features)",3,"Volume_Ratio",0.0058275026684592
+"Random Forest (all features)",3,"OBV",0.00271425518426955
+"Random Forest (all features)",3,"VPT",0
+"Random Forest (all features)",3,"CMF",0.00189798698877891
+"Random Forest (all features)",3,"Volume_ROC",0.00210460973076641
+"Random Forest (all features)",3,"DollarVolume",0.00209326227379473
+"Random Forest (all features)",3,"Amihud",0
+"Random Forest (all features)",3,"RollSpread",0.00605099056433823
+"Random Forest (all features)",3,"PriceImpact",0
+"Random Forest (all features)",3,"KyleLambda",0.00207352998630352
+"Random Forest (all features)",3,"IntradayVol",0.0155751398155742
+"Random Forest (all features)",3,"CLV",0.0041220954955168
+"Random Forest (all features)",3,"Gold",0.00199397971967948
+"Random Forest (all features)",3,"Gold_Return",0.0185913624612022
+"Random Forest (all features)",3,"CrudeOil",0
+"Random Forest (all features)",3,"CrudeOil_Return",0.000313336493578227
+"Random Forest (all features)",3,"SP500",0
+"Random Forest (all features)",3,"SP500_Return",0.00122750126628949
+"Random Forest (all features)",3,"EURUSD",0
+"Random Forest (all features)",3,"EURUSD_Return",0.00292207683276949
+"Random Forest (all features)",3,"GBPUSD",0.00718500617182738
+"Random Forest (all features)",3,"GBPUSD_Return",0.0121457068136394
+"Random Forest (all features)",3,"Nikkei",0
+"Random Forest (all features)",3,"Nikkei_Return",0.0065493674176601
+"Random Forest (all features)",3,"Mkt_Return",0.0267437179427193
+"Random Forest (all features)",3,"BTC_Return",0
+"Random Forest (all features)",3,"Mkt_Vol20",0
+"Random Forest (all features)",3,"Mkt_Trend50",0.0066472040421515
+"ExtraTrees (all features)",3,"Open_rel",0.00360794509369535
+"ExtraTrees (all features)",3,"High_rel",0.0192459119361512
+"ExtraTrees (all features)",3,"Low_rel",0.00279182648944875
+"ExtraTrees (all features)",3,"LogVolume",0.00655910596592365
+"ExtraTrees (all features)",3,"DayOfWeek",0.215379337562943
+"ExtraTrees (all features)",3,"Quarter",0.000798630514662897
+"ExtraTrees (all features)",3,"PriceChange",0
+"ExtraTrees (all features)",3,"HL_Range",0
+"ExtraTrees (all features)",3,"CO_Ratio",0
+"ExtraTrees (all features)",3,"SMA_5",0.0216349121336191
+"ExtraTrees (all features)",3,"EMA_12",0.0109857336705596
+"ExtraTrees (all features)",3,"EMA_26",0.0143211017254607
+"ExtraTrees (all features)",3,"SMA20_Slope",0.0076402963676803
+"ExtraTrees (all features)",3,"TypicalPrice",0.00970854544366515
+"ExtraTrees (all features)",3,"RollSD_5",0.000931813403132675
+"ExtraTrees (all features)",3,"RollSD_10",0.0263723986303514
+"ExtraTrees (all features)",3,"RollSD_20",0.0393261759395508
+"ExtraTrees (all features)",3,"ATR_14",0.0781296985623476
+"ExtraTrees (all features)",3,"BB_Upper",0.0100645379101848
+"ExtraTrees (all features)",3,"BB_Lower",0.0230807322226426
+"ExtraTrees (all features)",3,"BB_Width",0.00649966921237612
+"ExtraTrees (all features)",3,"ParkinsonVol",0.107566384426226
+"ExtraTrees (all features)",3,"LogRV_d",0.0480932220076567
+"ExtraTrees (all features)",3,"LogRV_w",0.0819537462736529
+"ExtraTrees (all features)",3,"LogRV_m",0.0306687832174458
+"ExtraTrees (all features)",3,"RSI_14",0.0190574513946193
+"ExtraTrees (all features)",3,"MACD",0.0138579885849382
+"ExtraTrees (all features)",3,"MACD_Signal",0
+"ExtraTrees (all features)",3,"MACD_Hist",0
+"ExtraTrees (all features)",3,"Stoch_K",0.0140108607534102
+"ExtraTrees (all features)",3,"Stoch_D",0.00649762985900079
+"ExtraTrees (all features)",3,"ROC_10",0.00555711267153033
+"ExtraTrees (all features)",3,"Momentum_10",0.00837757002675141
+"ExtraTrees (all features)",3,"CCI",0.00776483539296054
+"ExtraTrees (all features)",3,"Volume_SMA_5",0
+"ExtraTrees (all features)",3,"Volume_SMA_20",0
+"ExtraTrees (all features)",3,"Volume_Ratio",0.00262799097456841
+"ExtraTrees (all features)",3,"OBV",0.00621893595242041
+"ExtraTrees (all features)",3,"VPT",0.0114585496080339
+"ExtraTrees (all features)",3,"CMF",0.00421801741789665
+"ExtraTrees (all features)",3,"Volume_ROC",0.00615853597520466
+"ExtraTrees (all features)",3,"DollarVolume",0
+"ExtraTrees (all features)",3,"Amihud",0
+"ExtraTrees (all features)",3,"RollSpread",0.00358190394861351
+"ExtraTrees (all features)",3,"PriceImpact",0
+"ExtraTrees (all features)",3,"KyleLambda",0.00311116489702176
+"ExtraTrees (all features)",3,"IntradayVol",0.0284507586946676
+"ExtraTrees (all features)",3,"CLV",0.0019827302074946
+"ExtraTrees (all features)",3,"Gold",0
+"ExtraTrees (all features)",3,"Gold_Return",0
+"ExtraTrees (all features)",3,"CrudeOil",0
+"ExtraTrees (all features)",3,"CrudeOil_Return",0.0036496457465482
+"ExtraTrees (all features)",3,"SP500",0
+"ExtraTrees (all features)",3,"SP500_Return",0.0124100916495675
+"ExtraTrees (all features)",3,"EURUSD",0
+"ExtraTrees (all features)",3,"EURUSD_Return",0.00203574495113782
+"ExtraTrees (all features)",3,"GBPUSD",0
+"ExtraTrees (all features)",3,"GBPUSD_Return",0
+"ExtraTrees (all features)",3,"Nikkei",0
+"ExtraTrees (all features)",3,"Nikkei_Return",0.00379965263908229
+"ExtraTrees (all features)",3,"Mkt_Return",0.0148480178422939
+"ExtraTrees (all features)",3,"BTC_Return",0
+"ExtraTrees (all features)",3,"Mkt_Vol20",0.0397232713916235
+"ExtraTrees (all features)",3,"Mkt_Trend50",0.0152410307112379
+"GBM (all features)",3,"Open_rel",0
+"GBM (all features)",3,"High_rel",1.76370555041741e-05
+"GBM (all features)",3,"Low_rel",0.00591128303248432
+"GBM (all features)",3,"LogVolume",0
+"GBM (all features)",3,"DayOfWeek",0.384573874050949
+"GBM (all features)",3,"Quarter",0
+"GBM (all features)",3,"PriceChange",0
+"GBM (all features)",3,"HL_Range",0
+"GBM (all features)",3,"CO_Ratio",0.000176804853061426
+"GBM (all features)",3,"SMA_5",0.00935159463499191
+"GBM (all features)",3,"EMA_12",0.0161087336441892
+"GBM (all features)",3,"EMA_26",0
+"GBM (all features)",3,"SMA20_Slope",0.000476290495735624
+"GBM (all features)",3,"TypicalPrice",0.000906930081007441
+"GBM (all features)",3,"RollSD_5",0.000315755801435199
+"GBM (all features)",3,"RollSD_10",0
+"GBM (all features)",3,"RollSD_20",0.00146008401509557
+"GBM (all features)",3,"ATR_14",0.111412605723777
+"GBM (all features)",3,"BB_Upper",0.0171062029175905
+"GBM (all features)",3,"BB_Lower",0.01355438616905
+"GBM (all features)",3,"BB_Width",0
+"GBM (all features)",3,"ParkinsonVol",0.106981595675259
+"GBM (all features)",3,"LogRV_d",0.00958975556361458
+"GBM (all features)",3,"LogRV_w",0.0711353824233717
+"GBM (all features)",3,"LogRV_m",0.00771553269957192
+"GBM (all features)",3,"RSI_14",0.0118424976544016
+"GBM (all features)",3,"MACD",0.000502203704497237
+"GBM (all features)",3,"MACD_Signal",0.000566658489066503
+"GBM (all features)",3,"MACD_Hist",0
+"GBM (all features)",3,"Stoch_K",0.0406567551882104
+"GBM (all features)",3,"Stoch_D",0
+"GBM (all features)",3,"ROC_10",0
+"GBM (all features)",3,"Momentum_10",0.000376531430789854
+"GBM (all features)",3,"CCI",0.00452996349444074
+"GBM (all features)",3,"Volume_SMA_5",0.00255569554811995
+"GBM (all features)",3,"Volume_SMA_20",0.0056852935218467
+"GBM (all features)",3,"Volume_Ratio",0
+"GBM (all features)",3,"OBV",0
+"GBM (all features)",3,"VPT",0
+"GBM (all features)",3,"CMF",0
+"GBM (all features)",3,"Volume_ROC",0.000839399795661792
+"GBM (all features)",3,"DollarVolume",0
+"GBM (all features)",3,"Amihud",0
+"GBM (all features)",3,"RollSpread",0.0022368816566881
+"GBM (all features)",3,"PriceImpact",0.00111049632852748
+"GBM (all features)",3,"KyleLambda",0
+"GBM (all features)",3,"IntradayVol",0.0205166329635752
+"GBM (all features)",3,"CLV",0
+"GBM (all features)",3,"Gold",0.00954660581704429
+"GBM (all features)",3,"Gold_Return",0.0116323025341553
+"GBM (all features)",3,"CrudeOil",0
+"GBM (all features)",3,"CrudeOil_Return",0.019160861833004
+"GBM (all features)",3,"SP500",0
+"GBM (all features)",3,"SP500_Return",0
+"GBM (all features)",3,"EURUSD",0
+"GBM (all features)",3,"EURUSD_Return",0.00285657298296011
+"GBM (all features)",3,"GBPUSD",0
+"GBM (all features)",3,"GBPUSD_Return",0.0106022742057559
+"GBM (all features)",3,"Nikkei",0.024299558924217
+"GBM (all features)",3,"Nikkei_Return",0.00598188693273338
+"GBM (all features)",3,"Mkt_Return",0.011408815112448
+"GBM (all features)",3,"BTC_Return",0.00275169610781495
+"GBM (all features)",3,"Mkt_Vol20",0
+"GBM (all features)",3,"Mkt_Trend50",0.053545966937353
+"LASSO + Huber",3,"Open_rel",0
+"LASSO + Huber",3,"High_rel",0.00582269487136384
+"LASSO + Huber",3,"Low_rel",0
+"LASSO + Huber",3,"LogVolume",0.159496643318121
+"LASSO + Huber",3,"DayOfWeek",0.142152070583634
+"LASSO + Huber",3,"Quarter",0.0198005909351286
+"LASSO + Huber",3,"PriceChange",0
+"LASSO + Huber",3,"HL_Range",0
+"LASSO + Huber",3,"CO_Ratio",0
+"LASSO + Huber",3,"SMA_5",0
+"LASSO + Huber",3,"EMA_12",0
+"LASSO + Huber",3,"EMA_26",0
+"LASSO + Huber",3,"SMA20_Slope",0
+"LASSO + Huber",3,"TypicalPrice",0
+"LASSO + Huber",3,"RollSD_5",0.00268620773172689
+"LASSO + Huber",3,"RollSD_10",0
+"LASSO + Huber",3,"RollSD_20",0
+"LASSO + Huber",3,"ATR_14",0.0152173896272255
+"LASSO + Huber",3,"BB_Upper",0.00974228074086372
+"LASSO + Huber",3,"BB_Lower",0
+"LASSO + Huber",3,"BB_Width",0
+"LASSO + Huber",3,"ParkinsonVol",0.0156398210557931
+"LASSO + Huber",3,"LogRV_d",0.173784276581649
+"LASSO + Huber",3,"LogRV_w",0.195533666219429
+"LASSO + Huber",3,"LogRV_m",0.116817901608247
+"LASSO + Huber",3,"RSI_14",0
+"LASSO + Huber",3,"MACD",0
+"LASSO + Huber",3,"MACD_Signal",0
+"LASSO + Huber",3,"MACD_Hist",0
+"LASSO + Huber",3,"Stoch_K",0
+"LASSO + Huber",3,"Stoch_D",0
+"LASSO + Huber",3,"ROC_10",0
+"LASSO + Huber",3,"Momentum_10",0
+"LASSO + Huber",3,"CCI",0
+"LASSO + Huber",3,"Volume_SMA_5",0.052941262045631
+"LASSO + Huber",3,"Volume_SMA_20",0
+"LASSO + Huber",3,"Volume_Ratio",0
+"LASSO + Huber",3,"OBV",0
+"LASSO + Huber",3,"VPT",0
+"LASSO + Huber",3,"CMF",0
+"LASSO + Huber",3,"Volume_ROC",0.0721106417691102
+"LASSO + Huber",3,"DollarVolume",0.00335685992401904
+"LASSO + Huber",3,"Amihud",0
+"LASSO + Huber",3,"RollSpread",0
+"LASSO + Huber",3,"PriceImpact",0
+"LASSO + Huber",3,"KyleLambda",0
+"LASSO + Huber",3,"IntradayVol",0.000265443331276411
+"LASSO + Huber",3,"CLV",0
+"LASSO + Huber",3,"Gold",0
+"LASSO + Huber",3,"Gold_Return",0
+"LASSO + Huber",3,"CrudeOil",0
+"LASSO + Huber",3,"CrudeOil_Return",0
+"LASSO + Huber",3,"SP500",0
+"LASSO + Huber",3,"SP500_Return",0
+"LASSO + Huber",3,"EURUSD",0
+"LASSO + Huber",3,"EURUSD_Return",0
+"LASSO + Huber",3,"GBPUSD",0.0146322496567814
+"LASSO + Huber",3,"GBPUSD_Return",0
+"LASSO + Huber",3,"Nikkei",0
+"LASSO + Huber",3,"Nikkei_Return",0
+"LASSO + Huber",3,"Mkt_Return",0
+"LASSO + Huber",3,"BTC_Return",0
+"LASSO + Huber",3,"Mkt_Vol20",0
+"LASSO + Huber",3,"Mkt_Trend50",0
+"Adaptive LASSO + Huber",3,"Open_rel",0
+"Adaptive LASSO + Huber",3,"High_rel",0
+"Adaptive LASSO + Huber",3,"Low_rel",0
+"Adaptive LASSO + Huber",3,"LogVolume",0.0907817621083408
+"Adaptive LASSO + Huber",3,"DayOfWeek",0.131181987263004
+"Adaptive LASSO + Huber",3,"Quarter",0.0120735790922978
+"Adaptive LASSO + Huber",3,"PriceChange",0
+"Adaptive LASSO + Huber",3,"HL_Range",0
+"Adaptive LASSO + Huber",3,"CO_Ratio",0
+"Adaptive LASSO + Huber",3,"SMA_5",0.034725723232704
+"Adaptive LASSO + Huber",3,"EMA_12",0
+"Adaptive LASSO + Huber",3,"EMA_26",0
+"Adaptive LASSO + Huber",3,"SMA20_Slope",0.00294659555451479
+"Adaptive LASSO + Huber",3,"TypicalPrice",0
+"Adaptive LASSO + Huber",3,"RollSD_5",0
+"Adaptive LASSO + Huber",3,"RollSD_10",0
+"Adaptive LASSO + Huber",3,"RollSD_20",0
+"Adaptive LASSO + Huber",3,"ATR_14",0.0131457922443692
+"Adaptive LASSO + Huber",3,"BB_Upper",0.00916198671877307
+"Adaptive LASSO + Huber",3,"BB_Lower",0
+"Adaptive LASSO + Huber",3,"BB_Width",0
+"Adaptive LASSO + Huber",3,"ParkinsonVol",0.0460465080713734
+"Adaptive LASSO + Huber",3,"LogRV_d",0.158130314394303
+"Adaptive LASSO + Huber",3,"LogRV_w",0.238668656786193
+"Adaptive LASSO + Huber",3,"LogRV_m",0.105399606385973
+"Adaptive LASSO + Huber",3,"RSI_14",0.0927592577049171
+"Adaptive LASSO + Huber",3,"MACD",0
+"Adaptive LASSO + Huber",3,"MACD_Signal",0
+"Adaptive LASSO + Huber",3,"MACD_Hist",0
+"Adaptive LASSO + Huber",3,"Stoch_K",0
+"Adaptive LASSO + Huber",3,"Stoch_D",0
+"Adaptive LASSO + Huber",3,"ROC_10",0
+"Adaptive LASSO + Huber",3,"Momentum_10",0
+"Adaptive LASSO + Huber",3,"CCI",0
+"Adaptive LASSO + Huber",3,"Volume_SMA_5",0.0252985559496416
+"Adaptive LASSO + Huber",3,"Volume_SMA_20",0
+"Adaptive LASSO + Huber",3,"Volume_Ratio",0
+"Adaptive LASSO + Huber",3,"OBV",0
+"Adaptive LASSO + Huber",3,"VPT",0
+"Adaptive LASSO + Huber",3,"CMF",0
+"Adaptive LASSO + Huber",3,"Volume_ROC",0.0116883837641526
+"Adaptive LASSO + Huber",3,"DollarVolume",0.0141499195668893
+"Adaptive LASSO + Huber",3,"Amihud",0
+"Adaptive LASSO + Huber",3,"RollSpread",0
+"Adaptive LASSO + Huber",3,"PriceImpact",0
+"Adaptive LASSO + Huber",3,"KyleLambda",0
+"Adaptive LASSO + Huber",3,"IntradayVol",0
+"Adaptive LASSO + Huber",3,"CLV",0
+"Adaptive LASSO + Huber",3,"Gold",0
+"Adaptive LASSO + Huber",3,"Gold_Return",0
+"Adaptive LASSO + Huber",3,"CrudeOil",0
+"Adaptive LASSO + Huber",3,"CrudeOil_Return",0
+"Adaptive LASSO + Huber",3,"SP500",0.000227798260526565
+"Adaptive LASSO + Huber",3,"SP500_Return",0
+"Adaptive LASSO + Huber",3,"EURUSD",0
+"Adaptive LASSO + Huber",3,"EURUSD_Return",0
+"Adaptive LASSO + Huber",3,"GBPUSD",0.013613572902027
+"Adaptive LASSO + Huber",3,"GBPUSD_Return",0
+"Adaptive LASSO + Huber",3,"Nikkei",0
+"Adaptive LASSO + Huber",3,"Nikkei_Return",0
+"Adaptive LASSO + Huber",3,"Mkt_Return",0
+"Adaptive LASSO + Huber",3,"BTC_Return",0
+"Adaptive LASSO + Huber",3,"Mkt_Vol20",0
+"Adaptive LASSO + Huber",3,"Mkt_Trend50",0
+"SCAD + Huber",3,"Open_rel",0
+"SCAD + Huber",3,"High_rel",0
+"SCAD + Huber",3,"Low_rel",0
+"SCAD + Huber",3,"LogVolume",0.146543248367789
+"SCAD + Huber",3,"DayOfWeek",0.0925994085272833
+"SCAD + Huber",3,"Quarter",0.000886220720055633
+"SCAD + Huber",3,"PriceChange",0
+"SCAD + Huber",3,"HL_Range",0
+"SCAD + Huber",3,"CO_Ratio",0
+"SCAD + Huber",3,"SMA_5",0.0254877381169858
+"SCAD + Huber",3,"EMA_12",0
+"SCAD + Huber",3,"EMA_26",0
+"SCAD + Huber",3,"SMA20_Slope",0
+"SCAD + Huber",3,"TypicalPrice",0
+"SCAD + Huber",3,"RollSD_5",0.00902226101104324
+"SCAD + Huber",3,"RollSD_10",0
+"SCAD + Huber",3,"RollSD_20",0.00291147429488131
+"SCAD + Huber",3,"ATR_14",0
+"SCAD + Huber",3,"BB_Upper",0.00345857838056099
+"SCAD + Huber",3,"BB_Lower",0
+"SCAD + Huber",3,"BB_Width",0
+"SCAD + Huber",3,"ParkinsonVol",0.0430044002467245
+"SCAD + Huber",3,"LogRV_d",0.104647289222423
+"SCAD + Huber",3,"LogRV_w",0.143168902022092
+"SCAD + Huber",3,"LogRV_m",0.12092444965168
+"SCAD + Huber",3,"RSI_14",0.100357047971032
+"SCAD + Huber",3,"MACD",0
+"SCAD + Huber",3,"MACD_Signal",0
+"SCAD + Huber",3,"MACD_Hist",0.0495599931237364
+"SCAD + Huber",3,"Stoch_K",0
+"SCAD + Huber",3,"Stoch_D",0
+"SCAD + Huber",3,"ROC_10",0
+"SCAD + Huber",3,"Momentum_10",0.0263056356423269
+"SCAD + Huber",3,"CCI",0
+"SCAD + Huber",3,"Volume_SMA_5",0.000895755285638758
+"SCAD + Huber",3,"Volume_SMA_20",0.0256612973005374
+"SCAD + Huber",3,"Volume_Ratio",0
+"SCAD + Huber",3,"OBV",0
+"SCAD + Huber",3,"VPT",0.00760994807404463
+"SCAD + Huber",3,"CMF",0
+"SCAD + Huber",3,"Volume_ROC",0.0529424396297752
+"SCAD + Huber",3,"DollarVolume",0
+"SCAD + Huber",3,"Amihud",0
+"SCAD + Huber",3,"RollSpread",0
+"SCAD + Huber",3,"PriceImpact",0
+"SCAD + Huber",3,"KyleLambda",0
+"SCAD + Huber",3,"IntradayVol",0
+"SCAD + Huber",3,"CLV",0.0198345751131087
+"SCAD + Huber",3,"Gold",0
+"SCAD + Huber",3,"Gold_Return",0
+"SCAD + Huber",3,"CrudeOil",0.00457058987771873
+"SCAD + Huber",3,"CrudeOil_Return",0
+"SCAD + Huber",3,"SP500",0.00848444048417558
+"SCAD + Huber",3,"SP500_Return",0
+"SCAD + Huber",3,"EURUSD",0
+"SCAD + Huber",3,"EURUSD_Return",0
+"SCAD + Huber",3,"GBPUSD",0.0111243069363875
+"SCAD + Huber",3,"GBPUSD_Return",0
+"SCAD + Huber",3,"Nikkei",0
+"SCAD + Huber",3,"Nikkei_Return",0
+"SCAD + Huber",3,"Mkt_Return",0
+"SCAD + Huber",3,"BTC_Return",0
+"SCAD + Huber",3,"Mkt_Vol20",0
+"SCAD + Huber",3,"Mkt_Trend50",0
+"Forward AIC + Huber",3,"Open_rel",0
+"Forward AIC + Huber",3,"High_rel",0
+"Forward AIC + Huber",3,"Low_rel",0
+"Forward AIC + Huber",3,"LogVolume",0.169605260579725
+"Forward AIC + Huber",3,"DayOfWeek",0
+"Forward AIC + Huber",3,"Quarter",0
+"Forward AIC + Huber",3,"PriceChange",0
+"Forward AIC + Huber",3,"HL_Range",0
+"Forward AIC + Huber",3,"CO_Ratio",0
+"Forward AIC + Huber",3,"SMA_5",0
+"Forward AIC + Huber",3,"EMA_12",0
+"Forward AIC + Huber",3,"EMA_26",0
+"Forward AIC + Huber",3,"SMA20_Slope",0
+"Forward AIC + Huber",3,"TypicalPrice",0
+"Forward AIC + Huber",3,"RollSD_5",0
+"Forward AIC + Huber",3,"RollSD_10",0
+"Forward AIC + Huber",3,"RollSD_20",0
+"Forward AIC + Huber",3,"ATR_14",0
+"Forward AIC + Huber",3,"BB_Upper",0
+"Forward AIC + Huber",3,"BB_Lower",0
+"Forward AIC + Huber",3,"BB_Width",0
+"Forward AIC + Huber",3,"ParkinsonVol",0
+"Forward AIC + Huber",3,"LogRV_d",0
+"Forward AIC + Huber",3,"LogRV_w",0.651400330150278
+"Forward AIC + Huber",3,"LogRV_m",0
+"Forward AIC + Huber",3,"RSI_14",0
+"Forward AIC + Huber",3,"MACD",0
+"Forward AIC + Huber",3,"MACD_Signal",0
+"Forward AIC + Huber",3,"MACD_Hist",0
+"Forward AIC + Huber",3,"Stoch_K",0
+"Forward AIC + Huber",3,"Stoch_D",0
+"Forward AIC + Huber",3,"ROC_10",0
+"Forward AIC + Huber",3,"Momentum_10",0
+"Forward AIC + Huber",3,"CCI",0
+"Forward AIC + Huber",3,"Volume_SMA_5",0
+"Forward AIC + Huber",3,"Volume_SMA_20",0
+"Forward AIC + Huber",3,"Volume_Ratio",0
+"Forward AIC + Huber",3,"OBV",0
+"Forward AIC + Huber",3,"VPT",0
+"Forward AIC + Huber",3,"CMF",0
+"Forward AIC + Huber",3,"Volume_ROC",0
+"Forward AIC + Huber",3,"DollarVolume",0
+"Forward AIC + Huber",3,"Amihud",0
+"Forward AIC + Huber",3,"RollSpread",0
+"Forward AIC + Huber",3,"PriceImpact",0
+"Forward AIC + Huber",3,"KyleLambda",0
+"Forward AIC + Huber",3,"IntradayVol",0.178994409269998
+"Forward AIC + Huber",3,"CLV",0
+"Forward AIC + Huber",3,"Gold",0
+"Forward AIC + Huber",3,"Gold_Return",0
+"Forward AIC + Huber",3,"CrudeOil",0
+"Forward AIC + Huber",3,"CrudeOil_Return",0
+"Forward AIC + Huber",3,"SP500",0
+"Forward AIC + Huber",3,"SP500_Return",0
+"Forward AIC + Huber",3,"EURUSD",0
+"Forward AIC + Huber",3,"EURUSD_Return",0
+"Forward AIC + Huber",3,"GBPUSD",0
+"Forward AIC + Huber",3,"GBPUSD_Return",0
+"Forward AIC + Huber",3,"Nikkei",0
+"Forward AIC + Huber",3,"Nikkei_Return",0
+"Forward AIC + Huber",3,"Mkt_Return",0
+"Forward AIC + Huber",3,"BTC_Return",0
+"Forward AIC + Huber",3,"Mkt_Vol20",0
+"Forward AIC + Huber",3,"Mkt_Trend50",0
+"XGBoost (all features)",3,"Open_rel",0
+"XGBoost (all features)",3,"High_rel",0
+"XGBoost (all features)",3,"Low_rel",0.00319094685716435
+"XGBoost (all features)",3,"LogVolume",0.0529481729184954
+"XGBoost (all features)",3,"DayOfWeek",0.374962355439024
+"XGBoost (all features)",3,"Quarter",0
+"XGBoost (all features)",3,"PriceChange",0
+"XGBoost (all features)",3,"HL_Range",0
+"XGBoost (all features)",3,"CO_Ratio",0.00140514407245974
+"XGBoost (all features)",3,"SMA_5",0.0120021979549102
+"XGBoost (all features)",3,"EMA_12",0
+"XGBoost (all features)",3,"EMA_26",0
+"XGBoost (all features)",3,"SMA20_Slope",0.00331764034820461
+"XGBoost (all features)",3,"TypicalPrice",0.00230853409826215
+"XGBoost (all features)",3,"RollSD_5",0.000293118669751691
+"XGBoost (all features)",3,"RollSD_10",0.0156655688116008
+"XGBoost (all features)",3,"RollSD_20",0.00697438131750072
+"XGBoost (all features)",3,"ATR_14",0.0505884961394685
+"XGBoost (all features)",3,"BB_Upper",0.000512014457397714
+"XGBoost (all features)",3,"BB_Lower",0.00522678156072619
+"XGBoost (all features)",3,"BB_Width",0
+"XGBoost (all features)",3,"ParkinsonVol",0.0882987175374113
+"XGBoost (all features)",3,"LogRV_d",0.0117310732618664
+"XGBoost (all features)",3,"LogRV_w",0.197302083803693
+"XGBoost (all features)",3,"LogRV_m",0
+"XGBoost (all features)",3,"RSI_14",0
+"XGBoost (all features)",3,"MACD",3.65980670203878e-05
+"XGBoost (all features)",3,"MACD_Signal",0
+"XGBoost (all features)",3,"MACD_Hist",0
+"XGBoost (all features)",3,"Stoch_K",0.0241892788555601
+"XGBoost (all features)",3,"Stoch_D",0.00967791331850448
+"XGBoost (all features)",3,"ROC_10",0
+"XGBoost (all features)",3,"Momentum_10",0
+"XGBoost (all features)",3,"CCI",0.00763020970593309
+"XGBoost (all features)",3,"Volume_SMA_5",0
+"XGBoost (all features)",3,"Volume_SMA_20",0
+"XGBoost (all features)",3,"Volume_Ratio",0
+"XGBoost (all features)",3,"OBV",0.0022599359136411
+"XGBoost (all features)",3,"VPT",0.0168506803333305
+"XGBoost (all features)",3,"CMF",0
+"XGBoost (all features)",3,"Volume_ROC",0.000468350829728571
+"XGBoost (all features)",3,"DollarVolume",0
+"XGBoost (all features)",3,"Amihud",0.00265572015620295
+"XGBoost (all features)",3,"RollSpread",0
+"XGBoost (all features)",3,"PriceImpact",0.00238037922913123
+"XGBoost (all features)",3,"KyleLambda",0.00450396691698608
+"XGBoost (all features)",3,"IntradayVol",0.00485780832156973
+"XGBoost (all features)",3,"CLV",0.00865675540087912
+"XGBoost (all features)",3,"Gold",0.00244793693055558
+"XGBoost (all features)",3,"Gold_Return",0.0140996250623559
+"XGBoost (all features)",3,"CrudeOil",0
+"XGBoost (all features)",3,"CrudeOil_Return",0
+"XGBoost (all features)",3,"SP500",0
+"XGBoost (all features)",3,"SP500_Return",0.00609814916443754
+"XGBoost (all features)",3,"EURUSD",0
+"XGBoost (all features)",3,"EURUSD_Return",0
+"XGBoost (all features)",3,"GBPUSD",0.0065627893201972
+"XGBoost (all features)",3,"GBPUSD_Return",0.00318759506444101
+"XGBoost (all features)",3,"Nikkei",0
+"XGBoost (all features)",3,"Nikkei_Return",0
+"XGBoost (all features)",3,"Mkt_Return",0.0567090801615888
+"XGBoost (all features)",3,"BTC_Return",0
+"XGBoost (all features)",3,"Mkt_Vol20",0
+"XGBoost (all features)",3,"Mkt_Trend50",0
+"Multi-Strategy + Huber (ours)",4,"Open_rel",0
+"Multi-Strategy + Huber (ours)",4,"High_rel",0
+"Multi-Strategy + Huber (ours)",4,"Low_rel",0
+"Multi-Strategy + Huber (ours)",4,"LogVolume",0.168683354990493
+"Multi-Strategy + Huber (ours)",4,"DayOfWeek",0.104320728949462
+"Multi-Strategy + Huber (ours)",4,"Quarter",0
+"Multi-Strategy + Huber (ours)",4,"PriceChange",0
+"Multi-Strategy + Huber (ours)",4,"HL_Range",0
+"Multi-Strategy + Huber (ours)",4,"CO_Ratio",0
+"Multi-Strategy + Huber (ours)",4,"SMA_5",0
+"Multi-Strategy + Huber (ours)",4,"EMA_12",0
+"Multi-Strategy + Huber (ours)",4,"EMA_26",0
+"Multi-Strategy + Huber (ours)",4,"SMA20_Slope",0
+"Multi-Strategy + Huber (ours)",4,"TypicalPrice",0
+"Multi-Strategy + Huber (ours)",4,"RollSD_5",0
+"Multi-Strategy + Huber (ours)",4,"RollSD_10",0
+"Multi-Strategy + Huber (ours)",4,"RollSD_20",0
+"Multi-Strategy + Huber (ours)",4,"ATR_14",0
+"Multi-Strategy + Huber (ours)",4,"BB_Upper",0
+"Multi-Strategy + Huber (ours)",4,"BB_Lower",0
+"Multi-Strategy + Huber (ours)",4,"BB_Width",0
+"Multi-Strategy + Huber (ours)",4,"ParkinsonVol",0
+"Multi-Strategy + Huber (ours)",4,"LogRV_d",0
+"Multi-Strategy + Huber (ours)",4,"LogRV_w",0.726995916060045
+"Multi-Strategy + Huber (ours)",4,"LogRV_m",0
+"Multi-Strategy + Huber (ours)",4,"RSI_14",0
+"Multi-Strategy + Huber (ours)",4,"MACD",0
+"Multi-Strategy + Huber (ours)",4,"MACD_Signal",0
+"Multi-Strategy + Huber (ours)",4,"MACD_Hist",0
+"Multi-Strategy + Huber (ours)",4,"Stoch_K",0
+"Multi-Strategy + Huber (ours)",4,"Stoch_D",0
+"Multi-Strategy + Huber (ours)",4,"ROC_10",0
+"Multi-Strategy + Huber (ours)",4,"Momentum_10",0
+"Multi-Strategy + Huber (ours)",4,"CCI",0
+"Multi-Strategy + Huber (ours)",4,"Volume_SMA_5",0
+"Multi-Strategy + Huber (ours)",4,"Volume_SMA_20",0
+"Multi-Strategy + Huber (ours)",4,"Volume_Ratio",0
+"Multi-Strategy + Huber (ours)",4,"OBV",0
+"Multi-Strategy + Huber (ours)",4,"VPT",0
+"Multi-Strategy + Huber (ours)",4,"CMF",0
+"Multi-Strategy + Huber (ours)",4,"Volume_ROC",0
+"Multi-Strategy + Huber (ours)",4,"DollarVolume",0
+"Multi-Strategy + Huber (ours)",4,"Amihud",0
+"Multi-Strategy + Huber (ours)",4,"RollSpread",0
+"Multi-Strategy + Huber (ours)",4,"PriceImpact",0
+"Multi-Strategy + Huber (ours)",4,"KyleLambda",0
+"Multi-Strategy + Huber (ours)",4,"IntradayVol",0
+"Multi-Strategy + Huber (ours)",4,"CLV",0
+"Multi-Strategy + Huber (ours)",4,"Gold",0
+"Multi-Strategy + Huber (ours)",4,"Gold_Return",0
+"Multi-Strategy + Huber (ours)",4,"CrudeOil",0
+"Multi-Strategy + Huber (ours)",4,"CrudeOil_Return",0
+"Multi-Strategy + Huber (ours)",4,"SP500",0
+"Multi-Strategy + Huber (ours)",4,"SP500_Return",0
+"Multi-Strategy + Huber (ours)",4,"EURUSD",0
+"Multi-Strategy + Huber (ours)",4,"EURUSD_Return",0
+"Multi-Strategy + Huber (ours)",4,"GBPUSD",0
+"Multi-Strategy + Huber (ours)",4,"GBPUSD_Return",0
+"Multi-Strategy + Huber (ours)",4,"Nikkei",0
+"Multi-Strategy + Huber (ours)",4,"Nikkei_Return",0
+"Multi-Strategy + Huber (ours)",4,"Mkt_Return",0
+"Multi-Strategy + Huber (ours)",4,"BTC_Return",0
+"Multi-Strategy + Huber (ours)",4,"Mkt_Vol20",0
+"Multi-Strategy + Huber (ours)",4,"Mkt_Trend50",0
+"Random Forest (all features)",4,"Open_rel",0
+"Random Forest (all features)",4,"High_rel",0
+"Random Forest (all features)",4,"Low_rel",0.00288644797357864
+"Random Forest (all features)",4,"LogVolume",0
+"Random Forest (all features)",4,"DayOfWeek",0.403104729854211
+"Random Forest (all features)",4,"Quarter",0
+"Random Forest (all features)",4,"PriceChange",0
+"Random Forest (all features)",4,"HL_Range",0
+"Random Forest (all features)",4,"CO_Ratio",0.000988301627159675
+"Random Forest (all features)",4,"SMA_5",0.00997689248525286
+"Random Forest (all features)",4,"EMA_12",0.00579688484105538
+"Random Forest (all features)",4,"EMA_26",0.00193848905679707
+"Random Forest (all features)",4,"SMA20_Slope",0
+"Random Forest (all features)",4,"TypicalPrice",0.00243678241918685
+"Random Forest (all features)",4,"RollSD_5",0.00478701020502131
+"Random Forest (all features)",4,"RollSD_10",0.0117130708323532
+"Random Forest (all features)",4,"RollSD_20",0.0123324994962286
+"Random Forest (all features)",4,"ATR_14",0.0540070689382718
+"Random Forest (all features)",4,"BB_Upper",0.000434467697025706
+"Random Forest (all features)",4,"BB_Lower",0
+"Random Forest (all features)",4,"BB_Width",0.000507092819019586
+"Random Forest (all features)",4,"ParkinsonVol",0.100591664060852
+"Random Forest (all features)",4,"LogRV_d",0.0318882798857761
+"Random Forest (all features)",4,"LogRV_w",0.136789556798214
+"Random Forest (all features)",4,"LogRV_m",0.0528676729854837
+"Random Forest (all features)",4,"RSI_14",0.00283756496785305
+"Random Forest (all features)",4,"MACD",0.00886217745421059
+"Random Forest (all features)",4,"MACD_Signal",0
+"Random Forest (all features)",4,"MACD_Hist",0.00586359896315325
+"Random Forest (all features)",4,"Stoch_K",0.0116874095249858
+"Random Forest (all features)",4,"Stoch_D",0.0012119027902574
+"Random Forest (all features)",4,"ROC_10",0
+"Random Forest (all features)",4,"Momentum_10",0.000342421031606574
+"Random Forest (all features)",4,"CCI",0
+"Random Forest (all features)",4,"Volume_SMA_5",0.00108114591852369
+"Random Forest (all features)",4,"Volume_SMA_20",0.00027314878874937
+"Random Forest (all features)",4,"Volume_Ratio",0.0021518384991828
+"Random Forest (all features)",4,"OBV",0
+"Random Forest (all features)",4,"VPT",0.013889103087627
+"Random Forest (all features)",4,"CMF",0
+"Random Forest (all features)",4,"Volume_ROC",0.00466911474519523
+"Random Forest (all features)",4,"DollarVolume",0
+"Random Forest (all features)",4,"Amihud",0
+"Random Forest (all features)",4,"RollSpread",0.0016446071255631
+"Random Forest (all features)",4,"PriceImpact",0
+"Random Forest (all features)",4,"KyleLambda",0
+"Random Forest (all features)",4,"IntradayVol",0.00194299187023
+"Random Forest (all features)",4,"CLV",0
+"Random Forest (all features)",4,"Gold",0
+"Random Forest (all features)",4,"Gold_Return",0.00151124560170526
+"Random Forest (all features)",4,"CrudeOil",0
+"Random Forest (all features)",4,"CrudeOil_Return",0.00441997141235741
+"Random Forest (all features)",4,"SP500",0.00403151133786641
+"Random Forest (all features)",4,"SP500_Return",0.00492410105851242
+"Random Forest (all features)",4,"EURUSD",0
+"Random Forest (all features)",4,"EURUSD_Return",0
+"Random Forest (all features)",4,"GBPUSD",0.00583974705377537
+"Random Forest (all features)",4,"GBPUSD_Return",0
+"Random Forest (all features)",4,"Nikkei",0
+"Random Forest (all features)",4,"Nikkei_Return",0.00847884065208807
+"Random Forest (all features)",4,"Mkt_Return",0.0187032287519199
+"Random Forest (all features)",4,"BTC_Return",0
+"Random Forest (all features)",4,"Mkt_Vol20",0
+"Random Forest (all features)",4,"Mkt_Trend50",0.0625874173891496
+"ExtraTrees (all features)",4,"Open_rel",0.00607811780628892
+"ExtraTrees (all features)",4,"High_rel",0.018430576057034
+"ExtraTrees (all features)",4,"Low_rel",0.00388358225801503
+"ExtraTrees (all features)",4,"LogVolume",0
+"ExtraTrees (all features)",4,"DayOfWeek",0.258752464577097
+"ExtraTrees (all features)",4,"Quarter",0.00816695103421173
+"ExtraTrees (all features)",4,"PriceChange",0.00554571725781521
+"ExtraTrees (all features)",4,"HL_Range",0
+"ExtraTrees (all features)",4,"CO_Ratio",0.00712782373897543
+"ExtraTrees (all features)",4,"SMA_5",0.0155877844386134
+"ExtraTrees (all features)",4,"EMA_12",0.0199050300934402
+"ExtraTrees (all features)",4,"EMA_26",0.00493632482287053
+"ExtraTrees (all features)",4,"SMA20_Slope",0.00167409204515585
+"ExtraTrees (all features)",4,"TypicalPrice",0.00014807847163846
+"ExtraTrees (all features)",4,"RollSD_5",0.00098824513008351
+"ExtraTrees (all features)",4,"RollSD_10",0.0175316362691021
+"ExtraTrees (all features)",4,"RollSD_20",0.0171796437550237
+"ExtraTrees (all features)",4,"ATR_14",0.0689294118672684
+"ExtraTrees (all features)",4,"BB_Upper",0.0152706310826091
+"ExtraTrees (all features)",4,"BB_Lower",0.0213593414510681
+"ExtraTrees (all features)",4,"BB_Width",0.0146687525405016
+"ExtraTrees (all features)",4,"ParkinsonVol",0.0783842987505683
+"ExtraTrees (all features)",4,"LogRV_d",0.05080061641761
+"ExtraTrees (all features)",4,"LogRV_w",0.025482099465572
+"ExtraTrees (all features)",4,"LogRV_m",0.0630822664187939
+"ExtraTrees (all features)",4,"RSI_14",0.0036117843950464
+"ExtraTrees (all features)",4,"MACD",0.00527858954200821
+"ExtraTrees (all features)",4,"MACD_Signal",0.00145377274311954
+"ExtraTrees (all features)",4,"MACD_Hist",0.00825062813278202
+"ExtraTrees (all features)",4,"Stoch_K",0.0054205007105471
+"ExtraTrees (all features)",4,"Stoch_D",0.0107136099585091
+"ExtraTrees (all features)",4,"ROC_10",0.0171422024708517
+"ExtraTrees (all features)",4,"Momentum_10",0.017157188408791
+"ExtraTrees (all features)",4,"CCI",0
+"ExtraTrees (all features)",4,"Volume_SMA_5",0.0112623486730605
+"ExtraTrees (all features)",4,"Volume_SMA_20",0.00237381422225646
+"ExtraTrees (all features)",4,"Volume_Ratio",0.00131191525823111
+"ExtraTrees (all features)",4,"OBV",0
+"ExtraTrees (all features)",4,"VPT",0.0106643808320076
+"ExtraTrees (all features)",4,"CMF",0.00854779081119684
+"ExtraTrees (all features)",4,"Volume_ROC",0.0028719034919927
+"ExtraTrees (all features)",4,"DollarVolume",0
+"ExtraTrees (all features)",4,"Amihud",0
+"ExtraTrees (all features)",4,"RollSpread",0
+"ExtraTrees (all features)",4,"PriceImpact",0
+"ExtraTrees (all features)",4,"KyleLambda",0.000362376352387579
+"ExtraTrees (all features)",4,"IntradayVol",0.0566645844516986
+"ExtraTrees (all features)",4,"CLV",0.00411850597987328
+"ExtraTrees (all features)",4,"Gold",0
+"ExtraTrees (all features)",4,"Gold_Return",0.0123635657062748
+"ExtraTrees (all features)",4,"CrudeOil",0
+"ExtraTrees (all features)",4,"CrudeOil_Return",0
+"ExtraTrees (all features)",4,"SP500",0.00385045417965853
+"ExtraTrees (all features)",4,"SP500_Return",0.0038238371221994
+"ExtraTrees (all features)",4,"EURUSD",0
+"ExtraTrees (all features)",4,"EURUSD_Return",0
+"ExtraTrees (all features)",4,"GBPUSD",0
+"ExtraTrees (all features)",4,"GBPUSD_Return",0.00551899669501366
+"ExtraTrees (all features)",4,"Nikkei",0
+"ExtraTrees (all features)",4,"Nikkei_Return",0.0130695383230507
+"ExtraTrees (all features)",4,"Mkt_Return",0.0284661355247252
+"ExtraTrees (all features)",4,"BTC_Return",0.0121808443649535
+"ExtraTrees (all features)",4,"Mkt_Vol20",0.0183291145790551
+"ExtraTrees (all features)",4,"Mkt_Trend50",0.0112781313213529
+"GBM (all features)",4,"Open_rel",8.74127306812391e-05
+"GBM (all features)",4,"High_rel",0
+"GBM (all features)",4,"Low_rel",0.00317274828516075
+"GBM (all features)",4,"LogVolume",0.100812698542772
+"GBM (all features)",4,"DayOfWeek",0.302018371387864
+"GBM (all features)",4,"Quarter",0
+"GBM (all features)",4,"PriceChange",0
+"GBM (all features)",4,"HL_Range",0.00437794963851074
+"GBM (all features)",4,"CO_Ratio",0
+"GBM (all features)",4,"SMA_5",0.0151229715350559
+"GBM (all features)",4,"EMA_12",0.0139962473337971
+"GBM (all features)",4,"EMA_26",0
+"GBM (all features)",4,"SMA20_Slope",0
+"GBM (all features)",4,"TypicalPrice",0.00115281114833526
+"GBM (all features)",4,"RollSD_5",0
+"GBM (all features)",4,"RollSD_10",0
+"GBM (all features)",4,"RollSD_20",0
+"GBM (all features)",4,"ATR_14",0.0387917430088095
+"GBM (all features)",4,"BB_Upper",0
+"GBM (all features)",4,"BB_Lower",0
+"GBM (all features)",4,"BB_Width",0
+"GBM (all features)",4,"ParkinsonVol",0.0243182812302581
+"GBM (all features)",4,"LogRV_d",0.0473926345122102
+"GBM (all features)",4,"LogRV_w",0.202348623561927
+"GBM (all features)",4,"LogRV_m",0.0195033151292408
+"GBM (all features)",4,"RSI_14",0.0224632413785446
+"GBM (all features)",4,"MACD",0
+"GBM (all features)",4,"MACD_Signal",3.480982433263e-05
+"GBM (all features)",4,"MACD_Hist",0.003201175407857
+"GBM (all features)",4,"Stoch_K",0.0305124578697683
+"GBM (all features)",4,"Stoch_D",0.00341476906815807
+"GBM (all features)",4,"ROC_10",0.00443411562210764
+"GBM (all features)",4,"Momentum_10",0
+"GBM (all features)",4,"CCI",0.014359986500611
+"GBM (all features)",4,"Volume_SMA_5",0.000833021834888851
+"GBM (all features)",4,"Volume_SMA_20",0.00450851475471281
+"GBM (all features)",4,"Volume_Ratio",4.72935959808202e-05
+"GBM (all features)",4,"OBV",0
+"GBM (all features)",4,"VPT",0
+"GBM (all features)",4,"CMF",0
+"GBM (all features)",4,"Volume_ROC",0.00078825336331783
+"GBM (all features)",4,"DollarVolume",0.000871793745478785
+"GBM (all features)",4,"Amihud",0
+"GBM (all features)",4,"RollSpread",0
+"GBM (all features)",4,"PriceImpact",0
+"GBM (all features)",4,"KyleLambda",0.00264502866392842
+"GBM (all features)",4,"IntradayVol",0.0223235281500318
+"GBM (all features)",4,"CLV",0.0100808375401737
+"GBM (all features)",4,"Gold",0.00364448428337147
+"GBM (all features)",4,"Gold_Return",0
+"GBM (all features)",4,"CrudeOil",0
+"GBM (all features)",4,"CrudeOil_Return",0.00246852930371042
+"GBM (all features)",4,"SP500",0.000885871948715434
+"GBM (all features)",4,"SP500_Return",0.00216132318345288
+"GBM (all features)",4,"EURUSD",0
+"GBM (all features)",4,"EURUSD_Return",0.026069556226783
+"GBM (all features)",4,"GBPUSD",0.00249207002188168
+"GBM (all features)",4,"GBPUSD_Return",0.0178497278309384
+"GBM (all features)",4,"Nikkei",0
+"GBM (all features)",4,"Nikkei_Return",0.00509828353349333
+"GBM (all features)",4,"Mkt_Return",0.0106410875068553
+"GBM (all features)",4,"BTC_Return",0.011328305859567
+"GBM (all features)",4,"Mkt_Vol20",0
+"GBM (all features)",4,"Mkt_Trend50",0.023746124936716
+"LASSO + Huber",4,"Open_rel",0
+"LASSO + Huber",4,"High_rel",0.0161315854332773
+"LASSO + Huber",4,"Low_rel",0
+"LASSO + Huber",4,"LogVolume",0
+"LASSO + Huber",4,"DayOfWeek",0.161638411855263
+"LASSO + Huber",4,"Quarter",0.0447602996162027
+"LASSO + Huber",4,"PriceChange",0
+"LASSO + Huber",4,"HL_Range",0
+"LASSO + Huber",4,"CO_Ratio",0
+"LASSO + Huber",4,"SMA_5",0.0190956136637047
+"LASSO + Huber",4,"EMA_12",0
+"LASSO + Huber",4,"EMA_26",0
+"LASSO + Huber",4,"SMA20_Slope",0.00520088784663599
+"LASSO + Huber",4,"TypicalPrice",0
+"LASSO + Huber",4,"RollSD_5",0.0109799661770031
+"LASSO + Huber",4,"RollSD_10",0
+"LASSO + Huber",4,"RollSD_20",0
+"LASSO + Huber",4,"ATR_14",0
+"LASSO + Huber",4,"BB_Upper",0.0143144076867496
+"LASSO + Huber",4,"BB_Lower",0
+"LASSO + Huber",4,"BB_Width",0.00718719500969736
+"LASSO + Huber",4,"ParkinsonVol",0.000195886424951282
+"LASSO + Huber",4,"LogRV_d",0.0664970065308919
+"LASSO + Huber",4,"LogRV_w",0.161177905577063
+"LASSO + Huber",4,"LogRV_m",0.275240640819885
+"LASSO + Huber",4,"RSI_14",0.114324889961065
+"LASSO + Huber",4,"MACD",0
+"LASSO + Huber",4,"MACD_Signal",0
+"LASSO + Huber",4,"MACD_Hist",0
+"LASSO + Huber",4,"Stoch_K",0
+"LASSO + Huber",4,"Stoch_D",0
+"LASSO + Huber",4,"ROC_10",0
+"LASSO + Huber",4,"Momentum_10",0
+"LASSO + Huber",4,"CCI",0
+"LASSO + Huber",4,"Volume_SMA_5",0.0827386663609131
+"LASSO + Huber",4,"Volume_SMA_20",0
+"LASSO + Huber",4,"Volume_Ratio",0
+"LASSO + Huber",4,"OBV",0
+"LASSO + Huber",4,"VPT",0
+"LASSO + Huber",4,"CMF",0
+"LASSO + Huber",4,"Volume_ROC",0.0105106839376025
+"LASSO + Huber",4,"DollarVolume",0
+"LASSO + Huber",4,"Amihud",0
+"LASSO + Huber",4,"RollSpread",0
+"LASSO + Huber",4,"PriceImpact",0
+"LASSO + Huber",4,"KyleLambda",0
+"LASSO + Huber",4,"IntradayVol",0
+"LASSO + Huber",4,"CLV",0
+"LASSO + Huber",4,"Gold",0
+"LASSO + Huber",4,"Gold_Return",0
+"LASSO + Huber",4,"CrudeOil",0
+"LASSO + Huber",4,"CrudeOil_Return",0
+"LASSO + Huber",4,"SP500",0
+"LASSO + Huber",4,"SP500_Return",0
+"LASSO + Huber",4,"EURUSD",0
+"LASSO + Huber",4,"EURUSD_Return",0
+"LASSO + Huber",4,"GBPUSD",0.0100059530990939
+"LASSO + Huber",4,"GBPUSD_Return",0
+"LASSO + Huber",4,"Nikkei",0
+"LASSO + Huber",4,"Nikkei_Return",0
+"LASSO + Huber",4,"Mkt_Return",0
+"LASSO + Huber",4,"BTC_Return",0
+"LASSO + Huber",4,"Mkt_Vol20",0
+"LASSO + Huber",4,"Mkt_Trend50",0
+"Adaptive LASSO + Huber",4,"Open_rel",0
+"Adaptive LASSO + Huber",4,"High_rel",0
+"Adaptive LASSO + Huber",4,"Low_rel",0
+"Adaptive LASSO + Huber",4,"LogVolume",0.0120300246188878
+"Adaptive LASSO + Huber",4,"DayOfWeek",0.145453620490582
+"Adaptive LASSO + Huber",4,"Quarter",0.00911400076768157
+"Adaptive LASSO + Huber",4,"PriceChange",0
+"Adaptive LASSO + Huber",4,"HL_Range",0
+"Adaptive LASSO + Huber",4,"CO_Ratio",0
+"Adaptive LASSO + Huber",4,"SMA_5",0
+"Adaptive LASSO + Huber",4,"EMA_12",0
+"Adaptive LASSO + Huber",4,"EMA_26",0
+"Adaptive LASSO + Huber",4,"SMA20_Slope",0.0130937143039192
+"Adaptive LASSO + Huber",4,"TypicalPrice",0
+"Adaptive LASSO + Huber",4,"RollSD_5",0
+"Adaptive LASSO + Huber",4,"RollSD_10",0
+"Adaptive LASSO + Huber",4,"RollSD_20",0
+"Adaptive LASSO + Huber",4,"ATR_14",0
+"Adaptive LASSO + Huber",4,"BB_Upper",0.0136788049260523
+"Adaptive LASSO + Huber",4,"BB_Lower",0
+"Adaptive LASSO + Huber",4,"BB_Width",0
+"Adaptive LASSO + Huber",4,"ParkinsonVol",0.00520404184358711
+"Adaptive LASSO + Huber",4,"LogRV_d",0.139936583735963
+"Adaptive LASSO + Huber",4,"LogRV_w",0.209623551548255
+"Adaptive LASSO + Huber",4,"LogRV_m",0.256931735663527
+"Adaptive LASSO + Huber",4,"RSI_14",0.0757804080348588
+"Adaptive LASSO + Huber",4,"MACD",0
+"Adaptive LASSO + Huber",4,"MACD_Signal",0
+"Adaptive LASSO + Huber",4,"MACD_Hist",0
+"Adaptive LASSO + Huber",4,"Stoch_K",0
+"Adaptive LASSO + Huber",4,"Stoch_D",0
+"Adaptive LASSO + Huber",4,"ROC_10",0
+"Adaptive LASSO + Huber",4,"Momentum_10",0
+"Adaptive LASSO + Huber",4,"CCI",0
+"Adaptive LASSO + Huber",4,"Volume_SMA_5",0.0611081591757509
+"Adaptive LASSO + Huber",4,"Volume_SMA_20",0
+"Adaptive LASSO + Huber",4,"Volume_Ratio",0
+"Adaptive LASSO + Huber",4,"OBV",0
+"Adaptive LASSO + Huber",4,"VPT",0
+"Adaptive LASSO + Huber",4,"CMF",0
+"Adaptive LASSO + Huber",4,"Volume_ROC",0.0552697530308206
+"Adaptive LASSO + Huber",4,"DollarVolume",0
+"Adaptive LASSO + Huber",4,"Amihud",0
+"Adaptive LASSO + Huber",4,"RollSpread",0
+"Adaptive LASSO + Huber",4,"PriceImpact",0
+"Adaptive LASSO + Huber",4,"KyleLambda",0
+"Adaptive LASSO + Huber",4,"IntradayVol",0
+"Adaptive LASSO + Huber",4,"CLV",0
+"Adaptive LASSO + Huber",4,"Gold",0
+"Adaptive LASSO + Huber",4,"Gold_Return",0
+"Adaptive LASSO + Huber",4,"CrudeOil",0
+"Adaptive LASSO + Huber",4,"CrudeOil_Return",0
+"Adaptive LASSO + Huber",4,"SP500",0.00190559287412239
+"Adaptive LASSO + Huber",4,"SP500_Return",0
+"Adaptive LASSO + Huber",4,"EURUSD",0
+"Adaptive LASSO + Huber",4,"EURUSD_Return",0
+"Adaptive LASSO + Huber",4,"GBPUSD",0.000870008985992039
+"Adaptive LASSO + Huber",4,"GBPUSD_Return",0
+"Adaptive LASSO + Huber",4,"Nikkei",0
+"Adaptive LASSO + Huber",4,"Nikkei_Return",0
+"Adaptive LASSO + Huber",4,"Mkt_Return",0
+"Adaptive LASSO + Huber",4,"BTC_Return",0
+"Adaptive LASSO + Huber",4,"Mkt_Vol20",0
+"Adaptive LASSO + Huber",4,"Mkt_Trend50",0
+"SCAD + Huber",4,"Open_rel",0
+"SCAD + Huber",4,"High_rel",0
+"SCAD + Huber",4,"Low_rel",0
+"SCAD + Huber",4,"LogVolume",0.0104029785598694
+"SCAD + Huber",4,"DayOfWeek",0.0757670943638197
+"SCAD + Huber",4,"Quarter",0.00562537662561624
+"SCAD + Huber",4,"PriceChange",0
+"SCAD + Huber",4,"HL_Range",0
+"SCAD + Huber",4,"CO_Ratio",0
+"SCAD + Huber",4,"SMA_5",0.0595401555320302
+"SCAD + Huber",4,"EMA_12",0
+"SCAD + Huber",4,"EMA_26",0
+"SCAD + Huber",4,"SMA20_Slope",0
+"SCAD + Huber",4,"TypicalPrice",0
+"SCAD + Huber",4,"RollSD_5",0.00978676334735214
+"SCAD + Huber",4,"RollSD_10",0
+"SCAD + Huber",4,"RollSD_20",0.0078508470208845
+"SCAD + Huber",4,"ATR_14",0
+"SCAD + Huber",4,"BB_Upper",0.0411732691576553
+"SCAD + Huber",4,"BB_Lower",0
+"SCAD + Huber",4,"BB_Width",0
+"SCAD + Huber",4,"ParkinsonVol",0.00566144409518147
+"SCAD + Huber",4,"LogRV_d",0.0763168861465677
+"SCAD + Huber",4,"LogRV_w",0.228102227173627
+"SCAD + Huber",4,"LogRV_m",0.114685522843829
+"SCAD + Huber",4,"RSI_14",0.168130929825745
+"SCAD + Huber",4,"MACD",0
+"SCAD + Huber",4,"MACD_Signal",0
+"SCAD + Huber",4,"MACD_Hist",0.0564171282392193
+"SCAD + Huber",4,"Stoch_K",0
+"SCAD + Huber",4,"Stoch_D",0
+"SCAD + Huber",4,"ROC_10",0
+"SCAD + Huber",4,"Momentum_10",0.005714709071904
+"SCAD + Huber",4,"CCI",0
+"SCAD + Huber",4,"Volume_SMA_5",0.0176271565464588
+"SCAD + Huber",4,"Volume_SMA_20",0.0318248092562954
+"SCAD + Huber",4,"Volume_Ratio",0
+"SCAD + Huber",4,"OBV",0
+"SCAD + Huber",4,"VPT",0.00729485584431474
+"SCAD + Huber",4,"CMF",0
+"SCAD + Huber",4,"Volume_ROC",0.0303088046587674
+"SCAD + Huber",4,"DollarVolume",0
+"SCAD + Huber",4,"Amihud",0
+"SCAD + Huber",4,"RollSpread",0
+"SCAD + Huber",4,"PriceImpact",0
+"SCAD + Huber",4,"KyleLambda",0
+"SCAD + Huber",4,"IntradayVol",0.0103426064456795
+"SCAD + Huber",4,"CLV",0.0253806135784383
+"SCAD + Huber",4,"Gold",0
+"SCAD + Huber",4,"Gold_Return",0
+"SCAD + Huber",4,"CrudeOil",0.000859457075488782
+"SCAD + Huber",4,"CrudeOil_Return",0
+"SCAD + Huber",4,"SP500",0.00936013177354827
+"SCAD + Huber",4,"SP500_Return",0
+"SCAD + Huber",4,"EURUSD",0
+"SCAD + Huber",4,"EURUSD_Return",0
+"SCAD + Huber",4,"GBPUSD",0
+"SCAD + Huber",4,"GBPUSD_Return",0
+"SCAD + Huber",4,"Nikkei",0
+"SCAD + Huber",4,"Nikkei_Return",0
+"SCAD + Huber",4,"Mkt_Return",0
+"SCAD + Huber",4,"BTC_Return",0.00182623281770746
+"SCAD + Huber",4,"Mkt_Vol20",0
+"SCAD + Huber",4,"Mkt_Trend50",0
+"Forward AIC + Huber",4,"Open_rel",0
+"Forward AIC + Huber",4,"High_rel",0
+"Forward AIC + Huber",4,"Low_rel",0
+"Forward AIC + Huber",4,"LogVolume",0.194279464148738
+"Forward AIC + Huber",4,"DayOfWeek",0
+"Forward AIC + Huber",4,"Quarter",0
+"Forward AIC + Huber",4,"PriceChange",0
+"Forward AIC + Huber",4,"HL_Range",0
+"Forward AIC + Huber",4,"CO_Ratio",0
+"Forward AIC + Huber",4,"SMA_5",0
+"Forward AIC + Huber",4,"EMA_12",0
+"Forward AIC + Huber",4,"EMA_26",0
+"Forward AIC + Huber",4,"SMA20_Slope",0
+"Forward AIC + Huber",4,"TypicalPrice",0
+"Forward AIC + Huber",4,"RollSD_5",0
+"Forward AIC + Huber",4,"RollSD_10",0
+"Forward AIC + Huber",4,"RollSD_20",0
+"Forward AIC + Huber",4,"ATR_14",0
+"Forward AIC + Huber",4,"BB_Upper",0
+"Forward AIC + Huber",4,"BB_Lower",0
+"Forward AIC + Huber",4,"BB_Width",0
+"Forward AIC + Huber",4,"ParkinsonVol",0
+"Forward AIC + Huber",4,"LogRV_d",0
+"Forward AIC + Huber",4,"LogRV_w",0.620324052093743
+"Forward AIC + Huber",4,"LogRV_m",0
+"Forward AIC + Huber",4,"RSI_14",0
+"Forward AIC + Huber",4,"MACD",0
+"Forward AIC + Huber",4,"MACD_Signal",0
+"Forward AIC + Huber",4,"MACD_Hist",0
+"Forward AIC + Huber",4,"Stoch_K",0
+"Forward AIC + Huber",4,"Stoch_D",0
+"Forward AIC + Huber",4,"ROC_10",0
+"Forward AIC + Huber",4,"Momentum_10",0
+"Forward AIC + Huber",4,"CCI",0
+"Forward AIC + Huber",4,"Volume_SMA_5",0
+"Forward AIC + Huber",4,"Volume_SMA_20",0
+"Forward AIC + Huber",4,"Volume_Ratio",0
+"Forward AIC + Huber",4,"OBV",0
+"Forward AIC + Huber",4,"VPT",0
+"Forward AIC + Huber",4,"CMF",0
+"Forward AIC + Huber",4,"Volume_ROC",0
+"Forward AIC + Huber",4,"DollarVolume",0
+"Forward AIC + Huber",4,"Amihud",0
+"Forward AIC + Huber",4,"RollSpread",0
+"Forward AIC + Huber",4,"PriceImpact",0
+"Forward AIC + Huber",4,"KyleLambda",0
+"Forward AIC + Huber",4,"IntradayVol",0.185396483757519
+"Forward AIC + Huber",4,"CLV",0
+"Forward AIC + Huber",4,"Gold",0
+"Forward AIC + Huber",4,"Gold_Return",0
+"Forward AIC + Huber",4,"CrudeOil",0
+"Forward AIC + Huber",4,"CrudeOil_Return",0
+"Forward AIC + Huber",4,"SP500",0
+"Forward AIC + Huber",4,"SP500_Return",0
+"Forward AIC + Huber",4,"EURUSD",0
+"Forward AIC + Huber",4,"EURUSD_Return",0
+"Forward AIC + Huber",4,"GBPUSD",0
+"Forward AIC + Huber",4,"GBPUSD_Return",0
+"Forward AIC + Huber",4,"Nikkei",0
+"Forward AIC + Huber",4,"Nikkei_Return",0
+"Forward AIC + Huber",4,"Mkt_Return",0
+"Forward AIC + Huber",4,"BTC_Return",0
+"Forward AIC + Huber",4,"Mkt_Vol20",0
+"Forward AIC + Huber",4,"Mkt_Trend50",0
+"XGBoost (all features)",4,"Open_rel",0
+"XGBoost (all features)",4,"High_rel",0
+"XGBoost (all features)",4,"Low_rel",0
+"XGBoost (all features)",4,"LogVolume",0.041371223033671
+"XGBoost (all features)",4,"DayOfWeek",0.308161121847507
+"XGBoost (all features)",4,"Quarter",0.00240529680698232
+"XGBoost (all features)",4,"PriceChange",0
+"XGBoost (all features)",4,"HL_Range",0
+"XGBoost (all features)",4,"CO_Ratio",0.00522582094961162
+"XGBoost (all features)",4,"SMA_5",0.0154315188945506
+"XGBoost (all features)",4,"EMA_12",0.0356684144722
+"XGBoost (all features)",4,"EMA_26",0
+"XGBoost (all features)",4,"SMA20_Slope",0
+"XGBoost (all features)",4,"TypicalPrice",0.00411086720682182
+"XGBoost (all features)",4,"RollSD_5",0
+"XGBoost (all features)",4,"RollSD_10",0.00195834067451613
+"XGBoost (all features)",4,"RollSD_20",0.00038717109051888
+"XGBoost (all features)",4,"ATR_14",0.0433601446342804
+"XGBoost (all features)",4,"BB_Upper",0.0109112496658898
+"XGBoost (all features)",4,"BB_Lower",0
+"XGBoost (all features)",4,"BB_Width",0
+"XGBoost (all features)",4,"ParkinsonVol",0.0385402010406004
+"XGBoost (all features)",4,"LogRV_d",0.000471432650171952
+"XGBoost (all features)",4,"LogRV_w",0.147065804534962
+"XGBoost (all features)",4,"LogRV_m",0.00257516825257714
+"XGBoost (all features)",4,"RSI_14",0.00602917061263866
+"XGBoost (all features)",4,"MACD",0.0044865252386336
+"XGBoost (all features)",4,"MACD_Signal",0
+"XGBoost (all features)",4,"MACD_Hist",0.00350175719917398
+"XGBoost (all features)",4,"Stoch_K",0.0515270149530985
+"XGBoost (all features)",4,"Stoch_D",0
+"XGBoost (all features)",4,"ROC_10",0
+"XGBoost (all features)",4,"Momentum_10",0.000636468950374374
+"XGBoost (all features)",4,"CCI",0.0163800801367949
+"XGBoost (all features)",4,"Volume_SMA_5",0
+"XGBoost (all features)",4,"Volume_SMA_20",0
+"XGBoost (all features)",4,"Volume_Ratio",0.00289321560592241
+"XGBoost (all features)",4,"OBV",0
+"XGBoost (all features)",4,"VPT",0.00293362153338823
+"XGBoost (all features)",4,"CMF",0.00327153909932883
+"XGBoost (all features)",4,"Volume_ROC",0.0125895142296521
+"XGBoost (all features)",4,"DollarVolume",0
+"XGBoost (all features)",4,"Amihud",0
+"XGBoost (all features)",4,"RollSpread",0.00142208082000862
+"XGBoost (all features)",4,"PriceImpact",0
+"XGBoost (all features)",4,"KyleLambda",0
+"XGBoost (all features)",4,"IntradayVol",0.00167777372862017
+"XGBoost (all features)",4,"CLV",0.00641606294161181
+"XGBoost (all features)",4,"Gold",0
+"XGBoost (all features)",4,"Gold_Return",0
+"XGBoost (all features)",4,"CrudeOil",0
+"XGBoost (all features)",4,"CrudeOil_Return",0.00600826431443865
+"XGBoost (all features)",4,"SP500",0.0265472568028111
+"XGBoost (all features)",4,"SP500_Return",0
+"XGBoost (all features)",4,"EURUSD",0.0165244994924503
+"XGBoost (all features)",4,"EURUSD_Return",0.0314741762848593
+"XGBoost (all features)",4,"GBPUSD",0
+"XGBoost (all features)",4,"GBPUSD_Return",0.0261685663023435
+"XGBoost (all features)",4,"Nikkei",0
+"XGBoost (all features)",4,"Nikkei_Return",0
+"XGBoost (all features)",4,"Mkt_Return",0.0296512637886184
+"XGBoost (all features)",4,"BTC_Return",0.0221630187352154
+"XGBoost (all features)",4,"Mkt_Vol20",0.0362137575345834
+"XGBoost (all features)",4,"Mkt_Trend50",0.0338405959405726

@@ -1,0 +1,2 @@
+"Target","Fitness_Objective","Note"
+"Target_LogVol","mse","fitness = per-coin averaged CV MSE + penalties"

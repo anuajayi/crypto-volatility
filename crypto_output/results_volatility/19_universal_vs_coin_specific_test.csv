@@ -1,0 +1,2 @@
+"N_Coins","Mean_MSE_Ratio_Universal_over_Specific","Wilcoxon_signed_rank_V","Wilcoxon_p","Paired_t","Paired_t_df","Paired_t_p","Note"
+8,0.976140153942535,11,0.362726506485098,-1.40214134454515,7,0.203627630123755,"Across-coin tests treat each coin's test-period MSE as one paired observation (n = number of coins); per-coin DM tests are in the coin table."

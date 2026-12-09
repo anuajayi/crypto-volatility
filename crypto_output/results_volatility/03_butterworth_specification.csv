@@ -1,0 +1,2 @@
+"Order","W_normalised","Nyquist_cycles_per_day","Cutoff_cycles_per_day","Cutoff_period_days","Filter_type","Used_in_modelling"
+3,0.05,0.5,0.025,40,"causal (one-sided) IIR, signal::filter",FALSE
