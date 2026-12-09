@@ -1,9 +1,12 @@
-name: Run R Script
+name: Run R Script and Save Outputs
 
 on:
   push:
     branches: [ main ]
   workflow_dispatch: # Allows manual runs from the Actions tab
+
+permissions:
+  contents: write
 
 jobs:
   run-r:
@@ -24,3 +27,13 @@ jobs:
 
       - name: Run R script
         run: Rscript crypto_analysis_pipeline.R
+
+      - name: Commit and push output files
+        run: |
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git add crypto_output
+          git commit -m "Auto-update outputs from R script [skip ci]" || echo "No changes to commit"
+          git push
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
