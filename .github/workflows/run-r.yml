@@ -18,12 +18,35 @@ jobs:
       - name: Set up R
         uses: r-lib/actions/setup-r@v2
 
+      - name: Install system dependencies
+        run: sudo apt-get update && sudo apt-get install -y libcurl4-openssl-dev libssl-dev libxml2-dev
+
       - name: Install R packages
         uses: r-lib/actions/setup-r-dependencies@v2
         with:
           packages: |
+            any::quantmod
+            any::TTR
             any::dplyr
-            any::ggplot2
+            any::tidyr
+            any::lubridate
+            any::zoo
+            any::e1071
+            any::tseries
+            any::car
+            any::MASS
+            any::lmtest
+            any::sandwich
+            any::rpart
+            any::ranger
+            any::gbm
+            any::randomForest
+            any::glmnet
+            any::caret
+            any::xgboost
+            any::rBayesianOptimization
+            any::signal
+            any::ncvreg
 
       - name: Run R script
         run: Rscript crypto_analysis_pipeline.R
@@ -33,6 +56,10 @@ jobs:
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git add crypto_output
+          if ! git diff --staged --quiet; then
+            git commit -m "Update crypto analysis outputs"
+            git push
+          fi
           git commit -m "Auto-update outputs from R script [skip ci]" || echo "No changes to commit"
           git push
         env:
