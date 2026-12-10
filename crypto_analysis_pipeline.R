@@ -32,7 +32,7 @@ if (!dir.exists("crypto_output")) dir.create("crypto_output")
 # ---------------------------------------------------------------------------
 # 0b. Configuration (every value is exported to 00_config.csv)
 # ---------------------------------------------------------------------------
-PIPELINE_MODE <- getOption("crypto.pipeline.mode", "fast")
+PIPELINE_MODE <- getOption("crypto.pipeline.mode", "full") # change to "fast" for a faster run
 
 CFG <- list(
   seed            = 2026,
@@ -144,8 +144,8 @@ CFG <- list(
   # stability_B outer half-samples used for every benchmark selector, and the
   # Jaccard similarity of the resulting FINAL sets is reported. Cost: about
   # stability_B x the main selection time.
-  exact_stability   = getOption("crypto.exact_stability", FALSE),
-  exact_stability_variants = getOption("crypto.stab_variants", "reported"),   # "reported" or "all"
+  exact_stability   = getOption("crypto.exact_stability", TRUE),
+  exact_stability_variants = getOption("crypto.stab_variants", "all"),   # "reported" or "all"
   corr_screen_threshold = 0.95,      # drop one of each feature pair with |r| > 0.95 (training data) + exact aliases
   add_market_features = TRUE,        # market return, BTC return, market vol, market trend
   # stability selection (Sec. 7, 14)
